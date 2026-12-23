@@ -1,0 +1,1017 @@
+Invented delivery data for a learning project - not real company data
+Shipment_ID,Ship_Date,Promised_Date,Delivered_Date,Origin_DC,Destination_City,Destination_State,Carrier,Service_Level,Weight_kg,Freight_Cost_AUD,Status
+SHP-00922,17/09/2025,18/09/2025,18/09/2025,Sydney DC,Melbourne,VIC,Outback Linehaul,Standard,342.9,140.55,Delivered
+SHP-00995,05/09/2025,06/09/2025,06/09/2025,Brisbane DC,Gold Coast,QLD,Wattle Express,Express,71.6,91.57,Delivered
+SHP-00129,01/07/2025,02/07/2025,01/07/2025,Brisbane DC,Brisbane,QLD,Coastline Couriers,Standard,15.6,33.31,Delivered
+SHP-00257,28/10/2025,30/10/2025,02/11/2025,Sydney DC,Dubbo,NSW,Wattle Express,Standard,44.6,48.56,Delivered
+SHP-00212,27/11/2025,29/11/2025,28/11/2025,Melbourne DC,Wollongong,NSW,Redback Transport,Standard,92.0,80.59,Delivered
+SHP-00436,08/10/2025,10/10/2025,10/10/2025,Brisbane DC,Gold Coast,QLD,Outback Linehaul,Standard,35.0,46.89,Delivered
+SHP-00053,01/11/2025,02/11/2025,02/11/2025,Brisbane DC,Gold Coast,QLD,coastline couriers,Express,46.4,75.78,Delivered
+SHP-00849,21/07/2025,22/07/2025,23/07/2025,Brisbane DC,Melbourne,vic,Wattle Express,Standard,112.9,69.3,Delivered
+SHP-00216,26/12/2025,28/12/2025,29/12/2025,Sydney DC,Canberra,ACT,Redback Transport,Standard,114.6,101.5,Delivered
+SHP-00346,17/11/2025,18/11/2025,18/11/2025,Sydney DC,Brisbane,Queensland,Wattle Express,Standard,358.8,151.18,Delivered
+SHP-00563,30/10/2025,31/10/2025,,Melbourne DC,Ballarat,VIC,Outback Linehaul,Express,151.4,162.21,In Transit
+SHP-00453,01/12/2025,03/12/2025,05/12/2025,Brisbane DC,Canberra,ACT,Redback Transport,Standard,101.3,93.16,Delivered
+SHP-00022,17/08/2025,19/08/2025,21/08/2025,Brisbane DC,Geelong,VIC,Wattle Express,Standard,5.2,31.67,Delivered
+SHP-00443,09/07/2025,11/07/2025,11/07/2025,Melbourne DC,Canberra,ACT,Wattle Express,Standard,163.1,127.93,Delivered
+SHP-00343,03/09/2025,05/09/2025,05/09/2025,Melbourne DC,Newcastle,NSW,Wattle Express,Standard,194.7,143.59,Delivered
+SHP-00269,06/08/2025,08/08/2025,08/08/2025,Melbourne DC,Newcastle,NSW,Wattle Express,Standard,207.5,158.63,Delivered
+SHP-00300,15/12/2025,16/12/2025,16/12/2025,Brisbane DC,Geelong,VIC,Outback Linehaul,Express,22.5,45.83,Delivered
+SHP-00880,24/09/2025,25/09/2025,25/09/2025,Sydney DC,Dubbo,NSW,Wattle Express,Express,93.5,111.03,Delivered
+SHP-00502,06/08/2025,10/08/2025,10/08/2025,Sydney DC,Perth,Western Australia,Wattle Express ,Standard,77.2,111.61,Delivered
+SHP-00239,04/12/2025,05/12/2025,05/12/2025,Brisbane DC,Melbourne,VIC,Wattle Express,Standard,84.2,55.65,Delivered
+SHP-00462,13/12/2025,14/12/2025,20/12/2025,Brisbane DC,Canberra,ACT,Outback Linehaul,Express,246.5,246.88,Delivered
+SHP-00477,07/10/2025,08/10/2025,12/10/2025,Brisbane DC,Brisbane,QLD,Redback Transport,Express,145.1,107.99,Delivered
+SHP-00686,02/08/2025,04/08/2025,03/08/2025,Sydney DC,Newcastle,NSW,Coastline Couriers,Standard,40.9,51.6,Delivered
+SHP-00941,20/08/2025,21/08/2025,21/08/2025,Brisbane DC,Melbourne,VIC,Coastline Couriers,Standard,27.5,41.11,Delivered
+SHP-00827,14/09/2025,16/09/2025,16/09/2025,Sydney DC,Canberra,ACT,wattle express,Standard,52.3,62.04,Delivered
+SHP-00318,04/07/2025,06/07/2025,06/07/2025,Melbourne DC,Newcastle,NSW,Wattle Express,Standard,39.5,54.21,Delivered
+SHP-00600,03/10/2025,04/10/2025,04/10/2025,Melbourne DC,Brisbane,QLD,Coastline Couriers,Express,27.4,44.69,Delivered
+SHP-00553,16/09/2025,20/09/2025,20/09/2025,Melbourne DC,Cairns,QLD,Outback Linehaul,Standard,15.1,48.96,Delivered
+SHP-00158,08/11/2025,10/11/2025,10/11/2025,Brisbane DC,Townsville,QLD,Coastline Couriers,Standard,64.1,63.43,Delivered
+SHP-00632,07/11/2025,09/11/2025,09/11/2025,Melbourne DC,Geelong,Victoria,Coastline Couriers,Standard,93.8,78.35,Delivered
+SHP-00654,16/08/2025,17/08/2025,21/08/2025,Melbourne DC,Geelong,VIC,Wattle Express,Express,151.1,170.11,Delivered
+SHP-00824,08/12/2025,09/12/2025,09/12/2025,Sydney DC,Melbourne,VIC,Coastline Couriers,Standard,263.2,123.65,Delivered
+SHP-00606,04/11/2025,06/11/2025,05/11/2025,Melbourne DC,Geelong,VIC,coastline couriers,Standard,62.0,68.0,Delivered
+SHP-00825,13/09/2025,17/09/2025,16/09/2025,Sydney DC,Cairns,qld,Redback Transport,Standard,96.6,141.22,Delivered
+SHP-00057,2025-09-29,2025-10-03,2025-10-05,Melbourne DC,Hobart,TAS,Outback Linehaul,Standard,15.0,41.23,Delivered
+SHP-00086,25/09/2025,27/09/2025,27/09/2025,Melbourne DC,Canberra,ACT,Outback Linehaul,Standard,500.8,335.18,Delivered
+SHP-00351,26/08/2025,30/08/2025,30/08/2025,Melbourne DC,Hobart,Tasmania,Wattle Express,Standard,122.3,165.52,Delivered
+SHP-00875,13/07/2025,15/07/2025,15/07/2025,Melbourne DC,Canberra,ACT,Redback Transport,,77.7,74.6,Delivered
+SHP-00840,16/09/2025,17/09/2025,17/09/2025,Sydney DC,Sydney,NSW,Redback Transport,Standard,160.2,82.91,Delivered
+SHP-00415,21/07/2025,22/07/2025,22/07/2025,Sydney DC,Ballarat,VIC,Coastline Couriers,Express,284.5,$282.29,Delivered
+SHP-00184,17/12/2025,18/12/2025,18/12/2025,Melbourne DC,Brisbane,QLD,Redback Transport,Standard,93.7,60.23,Delivered
+SHP-00509,15/12/2025,17/12/2025,17/12/2025,Brisbane DC,Newcastle,NSW,Redback Transport,Standard,108.3,86.06,Delivered
+SHP-00876,12/10/2025,13/10/2025,15/10/2025,Melbourne DC,Brisbane,QLD,Outback Linehaul,Standard,66.1,46.19,Delivered
+SHP-00971,02/08/2025,04/08/2025,05/08/2025,Sydney DC,Dubbo,NSW,REDBACK,Standard,26.7,50.6,Delivered
+SHP-00953,2025-11-20,2025-11-22,2025-11-22,Brisbane DC,Ballarat,VIC,Wattle Express,Standard,56.2,59.42,Delivered
+SHP-00935,08/08/2025,09/08/2025,11/08/2025,Melbourne DC,Sydney,NSW,Wattle Express,Standard,176.3,93.42,Delivered
+SHP-00822,30/09/2025,02/10/2025,02/10/2025,Melbourne DC,Wollongong,NSW,Outback Linehaul,Standard,41.7,50.36,Delivered
+SHP-00028,18/10/2025,20/10/2025,21/10/2025,Melbourne DC,Geelong,VIC,Coastline Couriers,Standard,102.1,90.0,Delivered
+SHP-00345,23/12/2025,26/12/2025,01/01/2026,Sydney DC,Adelaide,SA,Outback Linehaul,Standard,23.8,40.69,Delivered
+SHP-00256,09/10/2025,13/10/2025,13/10/2025,Sydney DC,Townsville,QLD,Wattle Express,Standard,60.6,100.81,Delivered
+SHP-00688,11/12/2025,13/12/2025,13/12/2025,Melbourne DC,Canberra,ACT,redback transport,Standard,60.5,59.58,Delivered
+SHP-00877,01/07/2025,03/07/2025,02/07/2025,Brisbane DC,Townsville,QLD,Coastline Couriers,Standard,94.6,86.98,Delivered
+SHP-00916,20/08/2025,21/08/2025,21/08/2025,Sydney DC,Sydney,NSW,Outback Linehaul ,Standard,72.6,$56.90,Delivered
+SHP-00806,2025-10-01,2025-10-04,2025-10-04,Melbourne DC,Adelaide,SA,wattle express,Standard,81.2,96.98,Delivered
+SHP-00455,25/12/2025,27/12/2025,27/12/2025,Sydney DC,Geelong,VIC,Coastline Couriers,Standard,53.3,$63.51,Delivered
+SHP-00540,05/11/2025,09/11/2025,09/11/2025,Melbourne DC,Dubbo,NSW,Outback Linehaul,Standard,77.1,114.52,Delivered
+SHP-00940,27/11/2025,28/11/2025,28/11/2025,Sydney DC,Brisbane,QLD,Coastline Couriers,Standard,50.5,43.8,Delivered
+SHP-00438,15/12/2025,19/12/2025,19/12/2025,Melbourne DC,Cairns,QLD,Redback Transport,Standard,149.9,195.47,Delivered
+SHP-00179,04/08/2025,06/08/2025,05/08/2025,Sydney DC,Canberra,ACT,Wattle Express,Standard,11.2,33.45,Delivered
+SHP-00174,09/08/2025,10/08/2025,10/08/2025,Melbourne DC,Brisbane,qld,Wattle Express,Standard,50.0,44.56,Delivered
+SHP-00513,26/12/2025,28/12/2025,30/12/2025,Sydney DC,Gold Coast,QLD,wattle express,Standard,145.6,$107.59,Delivered
+SHP-00027,14/07/2025,15/07/2025,15/07/2025,Melbourne DC,Canberra,ACT,Wattle Express,Express,23.2,42.84,Delivered
+SHP-00775,02/11/2025,03/11/2025,09/11/2025,Brisbane DC,Newcastle,NSW,Outback Linehaul,Express,44.3,59.95,Delivered
+SHP-00361,13/12/2025,15/12/2025,16/12/2025,Brisbane DC,Canberra,ACT,Redback Transport,Standard,16.3,31.8,Delivered
+SHP-00466,21/08/2025,23/08/2025,23/08/2025,Sydney DC,Dubbo,nsw,Redback Transport,Standard,29.7,45.07,Delivered
+SHP-00495,23/10/2025,26/10/2025,26/10/2025,Sydney DC,Hobart,TAS,Wattle Express,Express,17.7,54.51,Delivered
+SHP-00493,11/12/2025,15/12/2025,15/12/2025,Melbourne DC,Perth,WA,Wattle Express,Standard,26.2,61.11,Delivered
+SHP-00282,2025-11-24,2025-11-25,2025-11-25,Melbourne DC,Newcastle,NSW,Redback Transport,Express,234.9,245.65,Delivered
+SHP-00747,31/10/2025,02/11/2025,04/11/2025,Sydney DC,Gold Coast,QLD,Outback Linehaul ,Standard,110.6,101.08,Delivered
+SHP-00978,07/10/2025,08/10/2025,08/10/2025,Sydney DC,Melbourne,VIC,Coastline Couriers,Standard,478.8,190.72,Delivered
+SHP-00349,19/12/2025,25/12/2025,31/12/2025,Sydney DC,Darwin,NT,Coastline Couriers,Standard,197.3,296.42,Delivered
+SHP-00089,10/07/2025,14/07/2025,14/07/2025,Brisbane DC,Hobart,TAS,Wattle Express,Standard,27.5,56.08,Delivered
+SHP-00233,2025-10-10,2025-10-12,2025-10-12,Melbourne DC,Adelaide,sa,Outback Linehaul,Express,65.9,108.28,Delivered
+SHP-00751,07/08/2025,08/08/2025,08/08/2025,Sydney DC,Melbourne,VIC,Redback Transport,Standard,151.7,83.27,Delivered
+SHP-00689,04/10/2025,07/10/2025,08/10/2025,Melbourne DC,Perth,WA,Coastline Couriers,Express,34.5,80.38,Delivered
+SHP-00869,21/09/2025,22/09/2025,22/09/2025,Sydney DC,Canberra,ACT,Coastline Couriers,Express,39.7,56.97,Delivered
+SHP-00480,24/10/2025,25/10/2025,24/10/2025,Sydney DC,Sydney,nsw,Coastline Couriers,Standard,15.3,30.1,Delivered
+SHP-00903,16/12/2025,17/12/2025,20/12/2025,Brisbane DC,Geelong,VIC,Coastline Couriers,Express,92.5,112.02,Delivered
+SHP-00315,26/09/2025,28/09/2025,27/09/2025,Brisbane DC,Gold Coast,QLD,Outback Linehaul,Standard,37.6,55.32,Delivered
+SHP-00132,26/12/2025,28/12/2025,29/12/2025,Brisbane DC,Geelong,Victoria,Outback Linehaul,Standard,60.8,57.14,Delivered
+SHP-00745,02/08/2025,05/08/2025,05/08/2025,Melbourne DC,Cairns,QLD,Coastline Couriers,Express,147.7,275.95,Delivered
+SHP-00435,10/08/2025,12/08/2025,12/08/2025,Brisbane DC,Townsville,QLD,Redback Transport,Standard,85.9,$86.21,Delivered
+SHP-00485,17/10/2025,21/10/2025,21/10/2025,Melbourne DC,Hobart,TAS,Coastline Couriers,Standard,31.9,55.2,Delivered
+SHP-00297,01/12/2025,02/12/2025,02/12/2025,Sydney DC,Newcastle,NSW,Outback Linehaul,Express,179.7,196.69,Delivered
+SHP-00562,01/12/2025,03/12/2025,02/12/2025,Melbourne DC,Canberra,ACT,Wattle Express,Standard,32.7,54.39,Delivered
+SHP-00335,2025-12-13,2025-12-14,2025-12-14,Melbourne DC,Brisbane,QLD,Outback Linehaul,Standard,45.3,46.09,Delivered
+SHP-00149,08/12/2025,12/12/2025,12/12/2025,Brisbane DC,Hobart,TAS,Coastline Couriers,Standard,58.3,94.4,Delivered
+SHP-00072,01/09/2025,04/09/2025,06/09/2025,Melbourne DC,Hobart,TAS,Outback Linehaul,Express,250.8,447.01,Delivered
+SHP-00264,27/09/2025,29/09/2025,28/09/2025,Melbourne DC,Adelaide,SA,Redback Transport,Express,77.8,131.36,Delivered
+SHP-00320,29/10/2025,30/10/2025,30/10/2025,Sydney DC,Sydney,nsw,Coastline Couriers,Standard,118.1,66.3,Delivered
+SHP-00705,08/12/2025,09/12/2025,09/12/2025,Sydney DC,Brisbane,QLD,Outback Linehaul ,Standard,200.6,93.47,Delivered
+SHP-00537,13/07/2025,15/07/2025,15/07/2025,Sydney DC,Canberra,ACT,Redback Transport,Standard,83.0,77.83,Delivered
+SHP-00529,04/12/2025,08/12/2025,08/12/2025,Melbourne DC,Hobart,TAS,Coastline Couriers,Standard,88.2,$131.00,Delivered
+SHP-00939,20/07/2025,23/07/2025,23/07/2025,Melbourne DC,Adelaide,South Australia,Wattle Express,Standard,58.2,78.01,Delivered
+SHP-00588,29/07/2025,31/07/2025,31/07/2025,Brisbane DC,Newcastle,NSW,Redback Transport,Standard,192.3,146.12,Delivered
+SHP-00105,06/12/2025,08/12/2025,14/12/2025,Brisbane DC,Wollongong,New South Wales,Outback Linehaul,Standard,108.4,91.67,Delivered
+SHP-00636,17/12/2025,20/12/2025,21/12/2025,Sydney DC,Hobart,TAS,Wattle Express,Express,234.3,419.88,Delivered
+SHP-00425,20/09/2025,24/09/2025,26/09/2025,Sydney DC,Perth,WA,Wattle Express,Standard,12.9,49.15,Delivered
+SHP-00305,02/09/2025,04/09/2025,04/09/2025,Brisbane DC,Ballarat,VIC,Wattle Express,Standard,26.3,44.61,Delivered
+SHP-00853,01/11/2025,02/11/2025,,Sydney DC,Dubbo,NSW,Outback Linehaul,Express,69.8,84.64,Cancelled
+SHP-00974,27/10/2025,30/10/2025,30/10/2025,Brisbane DC,Adelaide,SA,Redback Transport,Standard,10.8,36.29,Delivered
+SHP-00811,07/10/2025,08/10/2025,08/10/2025,Brisbane DC,Canberra,ACT,Redback Transport,Express,100.5,110.49,Delivered
+SHP-00621,14/12/2025,16/12/2025,18/12/2025,Brisbane DC,Ballarat,VIC,Outback Linehaul,Standard,26.1,37.41,Delivered
+SHP-00845,27/08/2025,31/08/2025,31/08/2025,Brisbane DC,Perth,WA,Wattle Express,Standard,74.7,$106.93,Delivered
+SHP-00144,31/10/2025,01/11/2025,01/11/2025,Sydney DC,Wollongong,NSW,Redback Transport,Express,28.6,46.85,Delivered
+SHP-00281,11/11/2025,12/11/2025,11/11/2025,Brisbane DC,Brisbane,QLD,Coastline Couriers,Express,77.2,65.01,Delivered
+SHP-00546,12/11/2025,14/11/2025,,Brisbane DC,Wollongong,NSW,Wattle Express,,102.9,87.88,Cancelled
+SHP-00881,17/12/2025,20/12/2025,19/12/2025,Melbourne DC,Townsville,QLD,Coastline Couriers,Express,9.9,47.26,Delivered
+SHP-00384,06/11/2025,10/11/2025,10/11/2025,Brisbane DC,Hobart,TAS,Redback Transport,Standard,61.9,95.86,Delivered
+SHP-00675,07/07/2025,10/07/2025,12/07/2025,Brisbane DC,Dubbo,New South Wales,Redback Transport,Express,149.7,279.62,Delivered
+SHP-00622,24/10/2025,30/10/2025,03/11/2025,Sydney DC,Darwin,NT,Outback Linehaul,Standard,134.5,216.27,Delivered
+SHP-00006,01/09/2025,03/09/2025,03/09/2025,Brisbane DC,Wollongong,NSW,Coastline Couriers,Standard,409.0,277.04,Delivered
+SHP-00154,28/07/2025,30/07/2025,30/07/2025,Brisbane DC,Canberra,ACT,Wattle Express,Standard,126.8,$102.09,Delivered
+SHP-00706,03/10/2025,07/10/2025,10/10/2025,Melbourne DC,Hobart,TAS,Outback Linehaul,Standard,56.5,85.26,Delivered
+SHP-00558,03/07/2025,05/07/2025,05/07/2025,Sydney DC,Gold Coast,QLD,Wattle Express,Standard,79.0,77.46,Delivered
+SHP-00299,07/11/2025,09/11/2025,10/11/2025,Brisbane DC,Canberra,ACT,Outback Linehaul,Standard,36.5,53.01,Delivered
+SHP-00834,22/07/2025,26/07/2025,26/07/2025,Brisbane DC,Hobart,TAS,Wattle Express,Standard,22.6,$57.93,Delivered
+SHP-00878,04/07/2025,06/07/2025,06/07/2025,Sydney DC,Geelong,VIC,Redback Transport,Standard,33.9,$41.49,Delivered
+SHP-00373,17/07/2025,19/07/2025,14/07/2025,Sydney DC,Canberra,ACT,OUTBACK LINEHAUL,Standard,42.7,49.92,Delivered
+SHP-00667,25/12/2025,27/12/2025,26/12/2025,Sydney DC,Gold Coast,QLD,wattle express,Standard,-17.4,40.54,Delivered
+SHP-00905,07/10/2025,08/10/2025,08/10/2025,Brisbane DC,Brisbane,QLD,Wattle Express,Express,27.0,34.74,Delivered
+SHP-00337,30/09/2025,02/10/2025,02/10/2025,Brisbane DC,Townsville,QLD,Redback Transport,Standard,290.6,206.15,Delivered
+SHP-00830,01/09/2025,03/09/2025,03/09/2025,Melbourne DC,Newcastle,NSW,Coastline Couriers,Standard,143.8,108.65,Delivered
+SHP-00327,13/07/2025,14/07/2025,13/07/2025,Brisbane DC,Melbourne,VIC,Outback Linehaul,Standard,11.2,33.01,Delivered
+SHP-00291,07/11/2025,08/11/2025,08/11/2025,Melbourne DC,Ballarat,VIC,Wattle Express,Express,30.6,54.23,Delivered
+SHP-00429,17/09/2025,21/09/2025,27/09/2025,Sydney DC,Cairns,QLD,Redback Transport,Standard,93.7,136.93,Delivered
+SHP-00040,01/08/2025,02/08/2025,02/08/2025,Melbourne DC,Newcastle,NSW,Coastline Couriers,Express,123.9,139.08,Delivered
+SHP-00503,10/07/2025,11/07/2025,11/07/2025,Melbourne DC,Melbourne,VIC,Coastline Couriers,Standard,289.7,129.13,Delivered
+SHP-00918,14/10/2025,15/10/2025,15/10/2025,Sydney DC,Brisbane,QLD,Wattle Express,Standard,408.0,163.95,Delivered
+SHP-00577,20/07/2025,21/07/2025,21/07/2025,Sydney DC,Canberra,ACT,Coastline Couriers ,Express,39.8,64.42,Delivered
+SHP-00649,07/12/2025,09/12/2025,08/12/2025,Brisbane DC,Cairns,QLD,Wattle Express,Standard,51.4,60.9,Delivered
+SHP-00963,28/12/2025,30/12/2025,30/12/2025,Melbourne DC,Wollongong,NSW,Wattle Express,Standard,151.0,124.38,Delivered
+SHP-00714,08/10/2025,09/10/2025,09/10/2025,Sydney DC,Sydney,NSW,Redback Transport,Standard,96.2,54.68,Delivered
+SHP-00656,10/12/2025,14/12/2025,14/12/2025,Brisbane DC,Hobart,TAS,Wattle Express,Standard,81.6,111.28,Delivered
+SHP-00872,10/09/2025,12/09/2025,12/09/2025,Melbourne DC,Ballarat,VIC,Coastline Couriers,Standard,109.7,99.23,Delivered
+SHP-00405,25/07/2025,27/07/2025,26/07/2025,Brisbane DC,Newcastle,NSW,Wattle Express,Standard,265.2,187.36,Delivered
+SHP-00755,27/12/2025,28/12/2025,28/12/2025,Brisbane DC,Geelong,VIC,Redback Transport,Express,26.0,56.33,Delivered
+SHP-00156,25/09/2025,26/09/2025,26/09/2025,Sydney DC,Dubbo,NSW,Redback Transport,Express,25.9,50.81,Delivered
+SHP-00989,01/07/2025,05/07/2025,05/07/2025,Brisbane DC,Hobart,TAS,Wattle Express,Standard,37.8,72.02,Delivered
+SHP-00789,2025-07-26,2025-07-28,2025-07-28,Brisbane DC,Ballarat,VIC,WATTLE EXP,Standard,37.2,53.73,Delivered
+SHP-00628,05/07/2025,09/07/2025,09/07/2025,Melbourne DC,Townsville,QLD,Wattle Express,Standard,68.6,100.53,Delivered
+SHP-00265,30/09/2025,02/10/2025,02/10/2025,Melbourne DC,Newcastle,NSW,Outback Linehaul,Standard,11.0,30.6,Delivered
+SHP-00334,06/10/2025,08/10/2025,08/10/2025,Brisbane DC,Townsville,QLD,Coastline Couriers,Standard,106.9,97.17,Delivered
+SHP-00440,08/07/2025,09/07/2025,08/07/2025,Sydney DC,Geelong,VIC,redback transport,Express,185.3,197.95,Delivered
+SHP-00258,11/07/2025,15/07/2025,15/07/2025,Sydney DC,Townsville,QLD,Outback Linehaul,Standard,28.8,57.02,Delivered
+SHP-00447,14/07/2025,20/07/2025,19/07/2025,Melbourne DC,Darwin,NT,Wattle Express,Standard,168.8,258.72,Delivered
+SHP-00193,09/12/2025,11/12/2025,11/12/2025,Brisbane DC,Newcastle,NSW,Coastline Couriers,Standard,30.0,38.91,Delivered
+SHP-00021,15/07/2025,17/07/2025,17/07/2025,Melbourne DC,Canberra,act,Wattle Express,Standard,12.9,$35.28,Delivered
+SHP-00060,17/07/2025,19/07/2025,20/07/2025,Sydney DC,Gold Coast,QLD,Outback Linehaul,Standard,27.7,42.86,Delivered
+SHP-00184,17/12/2025,18/12/2025,18/12/2025,Melbourne DC,Brisbane,QLD,Redback Transport,Standard,93.7,60.23,Delivered
+SHP-00279,17/12/2025,21/12/2025,20/12/2025,Sydney DC,Townsville,QLD,Coastline Couriers,Standard,46.3,74.88,Delivered
+SHP-00210,17/11/2025,21/11/2025,21/11/2025,Melbourne DC,Dubbo,NSW,Outback Linehaul,Standard,244.5,299.58,Delivered
+SHP-00819,12/10/2025,18/10/2025,21/10/2025,Sydney DC,Darwin,NT,Redback Transport,Standard,88.3,140.83,Delivered
+SHP-00470,21/11/2025,22/11/2025,22/11/2025,Sydney DC,Gold Coast,QLD,Wattle Express,Express,74.0,100.75,Delivered
+SHP-00886,16/09/2025,20/09/2025,22/09/2025,Sydney DC,Townsville,QLD,Coastline Couriers,Standard,29.3,53.03,Delivered
+SHP-00234,26/09/2025,27/09/2025,27/09/2025,Brisbane DC,Melbourne,VIC,Coastline Couriers ,Standard,62.1,54.6,Delivered
+SHP-00816,04/07/2025,08/07/2025,09/07/2025,Melbourne DC,Cairns,QLD,Redback Transport,Standard,81.0,111.51,Delivered
+SHP-00896,2025-11-11,2025-11-12,2025-11-11,Sydney DC,Sydney,NSW,Wattle Express,Express,15.1,33.79,Delivered
+SHP-00010,03/07/2025,04/07/2025,06/07/2025,Melbourne DC,Gold Coast,QLD,Outback Linehaul,Express,125.0,136.9,Delivered
+SHP-00165,28/11/2025,30/11/2025,02/12/2025,Melbourne DC,Gold Coast,QLD,Wattle Express,Standard,83.5,76.3,Delivered
+SHP-00360,01/10/2025,03/10/2025,03/10/2025,Sydney DC,Gold Coast,QLD,Wattle Express,Standard,54.8,54.58,Delivered
+SHP-00976,27/08/2025,29/08/2025,31/08/2025,Melbourne DC,Geelong,VIC,Wattle Express,,9.6,38.78,Delivered
+SHP-00137,29/09/2025,04/10/2025,04/10/2025,Melbourne DC,Darwin,NT,Wattle Express,Express,10.9,47.52,Delivered
+SHP-00119,02/08/2025,06/08/2025,06/08/2025,Brisbane DC,Perth,WA,Coastline Couriers,Standard,98.6,133.89,Delivered
+SHP-00676,16/10/2025,17/10/2025,17/10/2025,Brisbane DC,Melbourne,Victoria,Coastline Couriers,Standard,9.5,24.23,Delivered
+SHP-00517,23/08/2025,24/08/2025,25/08/2025,Melbourne DC,Brisbane,QLD,Redback Transport,Standard,63.6,52.31,Delivered
+SHP-00307,12/10/2025,15/10/2025,16/10/2025,Melbourne DC,Adelaide,SA,Coastline Couriers,Standard,67.2,87.79,Delivered
+SHP-00263,05/08/2025,07/08/2025,07/08/2025,Brisbane DC,Canberra,ACT,Wattle Express,Standard,185.0,$142.92,Delivered
+SHP-00280,16/07/2025,18/07/2025,18/07/2025,Melbourne DC,Gold Coast,QLD,Wattle Express,Standard,25.2,43.24,Delivered
+SHP-00874,26/07/2025,30/07/2025,29/07/2025,Melbourne DC,Cairns,QLD,Wattle Express,Standard,37.2,63.57,Delivered
+SHP-00389,01/10/2025,05/10/2025,05/10/2025,Melbourne DC,Dubbo,NSW,Redback Transport,Standard,44.3,74.0,Delivered
+SHP-00433,01/10/2025,02/10/2025,06/10/2025,Brisbane DC,Gold Coast,QLD,Coastline Couriers,Express,34.1,65.34,Delivered
+SHP-00039,11/10/2025,13/10/2025,13/10/2025,Brisbane DC,Ballarat,VIC,Coastline Couriers,Standard,7.3,34.82,Delivered
+SHP-00889,21/12/2025,23/12/2025,23/12/2025,Sydney DC,Newcastle,NSW,Redback Transport,Standard,79.9,74.48,Delivered
+SHP-00639,24/08/2025,25/08/2025,25/08/2025,Brisbane DC,Melbourne,VIC,redback transport,Standard,107.0,N/A,Delivered
+SHP-00607,11/09/2025,13/09/2025,15/09/2025,Sydney DC,Dubbo,NSW,Redback Transport,Standard,89.1,76.65,Delivered
+SHP-00025,17/11/2025,18/11/2025,18/11/2025,Sydney DC,Brisbane,QLD,REDBACK,Standard,119.3,75.73,Delivered
+SHP-00697,05/08/2025,06/08/2025,06/08/2025,Brisbane DC,Sydney,NSW,Coastline Couriers,Standard,112.6,N/A,Delivered
+SHP-00313,04/09/2025,06/09/2025,06/09/2025,Sydney DC,Wollongong,NSW,Coastline Couriers ,Standard,45.5,59.5,Delivered
+SHP-00873,2025-10-24,2025-10-26,2025-10-27,Sydney DC,Gold Coast,QLD,Wattle Express,Standard,50.1,56.01,Delivered
+SHP-00566,02/11/2025,03/11/2025,09/11/2025,Melbourne DC,Canberra,ACT,Coastline Couriers,Express,29.7,54.19,Delivered
+SHP-00500,18/10/2025,24/10/2025,24/10/2025,Sydney DC,Darwin,NT,Outback Linehaul,Standard,12.1,40.49,Delivered
+SHP-00171,12/10/2025,13/10/2025,13/10/2025,Brisbane DC,Ballarat,VIC,wattle express,Express,56.3,85.4,Delivered
+SHP-00802,07/09/2025,08/09/2025,08/09/2025,Sydney DC,Newcastle,NSW,Wattle Express,,178.4,192.83,Delivered
+SHP-00739,2025-12-04,2025-12-10,2025-12-16,Melbourne DC,Darwin,NT,wattle express,Standard,44.9,82.76,Delivered
+SHP-00044,15/09/2025,18/09/2025,17/09/2025,Sydney DC,Perth,WA,Redback Transport,Express,83.3,169.44,Delivered
+SHP-00790,18/11/2025,19/11/2025,19/11/2025,Brisbane DC,Melbourne,VIC,Wattle Express,Standard,201.5,101.28,Delivered
+SHP-00399,13/09/2025,14/09/2025,14/09/2025,Melbourne DC,Canberra,ACT,Wattle Express,Express,58.6,83.46,Delivered
+SHP-00637,27/09/2025,29/09/2025,29/09/2025,Brisbane DC,Townsville,QLD,Coastline Couriers,Standard,116.6,93.04,Delivered
+SHP-00727,01/08/2025,03/08/2025,03/08/2025,Brisbane DC,Wollongong,NSW,REDBACK,Standard,360.0,241.23,Delivered
+SHP-00765,12/11/2025,16/11/2025,15/11/2025,Melbourne DC,Dubbo,NSW,Coastline Couriers,Standard,25.6,$56.74,Delivered
+SHP-00016,23/09/2025,24/09/2025,23/09/2025,Sydney DC,Newcastle,NSW,Wattle Express,Express,40.1,70.12,Delivered
+SHP-00048,14/12/2025,16/12/2025,16/12/2025,Brisbane DC,Newcastle,NSW,Outback Linehaul,Standard,36.1,51.7,Delivered
+SHP-00292,05/09/2025,07/09/2025,07/09/2025,Melbourne DC,Adelaide,SA,Redback Transport,Express,37.8,71.57,Delivered
+SHP-00967,03/10/2025,04/10/2025,06/10/2025,Brisbane DC,Sydney,NSW,Redback Transport,Standard,17.1,40.62,Delivered
+SHP-00683,20/08/2025,24/08/2025,24/08/2025,Sydney DC,Cairns,QLD,Outback Linehaul,Standard,27.7,52.13,Delivered
+SHP-00972,12/11/2025,16/11/2025,15/11/2025,Sydney DC,Hobart,TAS,Redback Transport,Standard,53.5,85.38,Delivered
+SHP-00304,12/10/2025,13/10/2025,13/10/2025,Sydney DC,Melbourne,VIC,Coastline Couriers,Standard,54.7,43.98,Delivered
+SHP-00251,20/07/2025,24/07/2025,25/07/2025,Sydney DC,Hobart,TAS,Outback Linehaul,Standard,19.2,45.35,Delivered
+SHP-00301,14/07/2025,16/07/2025,16/07/2025,Brisbane DC,Townsville,QLD,Redback Transport,Standard,63.2,59.72,Delivered
+SHP-00664,22/12/2025,23/12/2025,23/12/2025,Sydney DC,Brisbane,QLD,Coastline Couriers,Express,245.4,160.96,Delivered
+SHP-00608,05/11/2025,07/11/2025,07/11/2025,Sydney DC,Geelong,VIC,Redback Transport,Standard,26.3,49.72,Delivered
+SHP-00358,05/10/2025,07/10/2025,07/10/2025,Brisbane DC,Gold Coast,QLD,Coastline Couriers,Standard,69.5,75.31,Delivered
+SHP-00942,09/07/2025,11/07/2025,12/07/2025,Brisbane DC,Canberra,ACT,Coastline Couriers,Standard,175.3,131.21,Delivered
+SHP-00507,19/08/2025,25/08/2025,25/08/2025,Sydney DC,Darwin,NT,Coastline Couriers,Standard,65.5,116.53,Delivered
+SHP-00536,18/11/2025,20/11/2025,20/11/2025,Melbourne DC,Canberra,act,coastline couriers,Standard,161.9,128.98,Delivered
+SHP-00229,09/11/2025,11/11/2025,,Brisbane DC,Townsville,QLD,Wattle Express,Standard,90.6,88.8,Cancelled
+SHP-00961,02/09/2025,06/09/2025,,Melbourne DC,Cairns,qld,Redback Transport,Standard,49.1,76.36,In Transit
+SHP-00973,04/10/2025,06/10/2025,08/10/2025,Melbourne DC,Gold Coast,QLD,Redback Transport,Standard,69.8,71.09,Delivered
+SHP-00220,30/11/2025,02/12/2025,02/12/2025,Brisbane DC,Canberra,ACT,Redback Transport,Standard,14.6,38.02,Delivered
+SHP-00419,21/09/2025,24/09/2025,24/09/2025,Melbourne DC,Adelaide,SA,Redback Transport,Standard,43.4,68.06,Delivered
+SHP-00088,21/11/2025,22/11/2025,22/11/2025,Sydney DC,Brisbane,QLD,Redback Transport,Standard,98.5,64.99,Delivered
+SHP-00791,06/11/2025,08/11/2025,10/11/2025,Melbourne DC,Wollongong,NSW,Redback Transport,Standard,94.5,77.38,Delivered
+SHP-00197,19/11/2025,21/11/2025,21/11/2025,Brisbane DC,Newcastle,nsw,Wattle Express,Standard,93.2,90.58,Delivered
+SHP-00711,14/07/2025,18/07/2025,22/07/2025,Brisbane DC,Dubbo,nsw,Redback Transport,Standard,51.7,78.24,Delivered
+SHP-00336,11/07/2025,13/07/2025,13/07/2025,Sydney DC,Geelong,VIC,Coastline Couriers,Standard,344.4,238.24,Delivered
+SHP-00494,30/10/2025,01/11/2025,01/11/2025,Sydney DC,Geelong,VIC,Redback Transport,Standard,35.5,48.42,Delivered
+SHP-00758,09/07/2025,10/07/2025,12/07/2025,Sydney DC,Wollongong,NSW,Coastline Couriers,Express,42.0,64.15,Delivered
+SHP-00244,06/09/2025,08/09/2025,07/09/2025,Melbourne DC,Wollongong,NSW,Wattle Express,Standard,68.5,$68.62,Delivered
+SHP-00779,07/09/2025,08/09/2025,07/09/2025,Sydney DC,Ballarat,VIC,Outback Linehaul,Express,337.1,328.26,Delivered
+SHP-00854,09/08/2025,10/08/2025,10/08/2025,Brisbane DC,Sydney,nsw,Redback Transport,Standard,30.2,33.56,Delivered
+SHP-00560,26/11/2025,27/11/2025,27/11/2025,Brisbane DC,Brisbane,QLD,Redback Transport,Standard,58.6,$43.29,Delivered
+SHP-00366,31/07/2025,02/08/2025,02/08/2025,Brisbane DC,Newcastle,NSW,Outback Linehaul,Standard,108.0,90.36,Delivered
+SHP-00642,02/09/2025,03/09/2025,30/08/2025,Brisbane DC,Melbourne,VIC,Coastline Couriers,Standard,145.5,72.39,Delivered
+SHP-00894,01/08/2025,02/08/2025,02/08/2025,Brisbane DC,Canberra,ACT,Coastline Couriers,Express,126.9,142.64,Delivered
+SHP-00357,12/07/2025,14/07/2025,14/07/2025,Sydney DC,Adelaide,SA,Redback Transport,Express,128.7,196.54,Delivered
+SHP-00488,26/11/2025,28/11/2025,01/12/2025,Brisbane DC,Wollongong,NSW,Coastline Couriers,Standard,70.4,69.05,Delivered
+SHP-00998,11/10/2025,17/10/2025,20/10/2025,Brisbane DC,Darwin,NT,Coastline Couriers,Standard,90.1,147.65,Delivered
+SHP-00966,09/10/2025,10/10/2025,,Brisbane DC,Brisbane,QLD,Redback Transport,Express,276.2,171.79,In Transit
+SHP-00065,21/07/2025,23/07/2025,23/07/2025,Melbourne DC,Gold Coast,QLD,Redback Transport,Standard,78.6,70.59,Delivered
+SHP-00786,21/09/2025,23/09/2025,23/09/2025,Sydney DC,Newcastle,nsw,Wattle Express ,,57.8,62.05,Delivered
+SHP-00093,23/08/2025,24/08/2025,24/08/2025,Brisbane DC,Ballarat,VIC,Wattle Express,Express,48.9,77.52,Delivered
+SHP-00012,20/08/2025,22/08/2025,22/08/2025,Brisbane DC,Townsville,QLD,Outback Linehaul,Standard,89.9,75.62,Delivered
+SHP-00367,06/10/2025,09/10/2025,09/10/2025,Sydney DC,Hobart,TAS,Wattle Express,Express,57.2,125.87,Delivered
+SHP-00330,15/08/2025,16/08/2025,16/08/2025,Melbourne DC,Melbourne,VIC,Outback Linehaul,Standard,259.2,$119.15,Delivered
+SHP-00071,30/07/2025,31/07/2025,01/08/2025,Brisbane DC,Sydney,NSW,Coastline Couriers,Standard,66.1,50.77,Delivered
+SHP-00188,2025-09-24,2025-09-25,2025-09-25,Brisbane DC,Ballarat,VIC,Redback Transport,Express,63.9,86.58,Delivered
+SHP-00924,04/11/2025,06/11/2025,05/11/2025,Sydney DC,Newcastle,NSW,Wattle Express,Standard,28.3,N/A,Delivered
+SHP-00017,13/10/2025,15/10/2025,19/10/2025,Brisbane DC,Canberra,ACT,Wattle Express,Standard,45.5,60.26,Delivered
+SHP-00793,01/07/2025,05/07/2025,06/07/2025,Melbourne DC,Perth,WA,Coastline Couriers,Standard,52.7,85.85,Delivered
+SHP-00490,13/09/2025,15/09/2025,15/09/2025,Melbourne DC,Geelong,VIC,Coastline Couriers,Standard,64.9,60.09,Delivered
+SHP-00169,28/07/2025,30/07/2025,29/07/2025,Melbourne DC,Newcastle,NSW,Wattle Express,Standard,57.2,67.09,Delivered
+SHP-00884,15/10/2025,18/10/2025,,Melbourne DC,Adelaide,SA,Outback Linehaul,Standard,43.5,65.67,In Transit
+SHP-00185,15/10/2025,19/10/2025,19/10/2025,Melbourne DC,Perth,WA,Coastline Couriers,Standard,140.6,187.4,Delivered
+SHP-00839,18/08/2025,22/08/2025,22/08/2025,Brisbane DC,Dubbo,NSW,Wattle Express,Standard,81.4,112.69,Delivered
+SHP-00581,20/10/2025,21/10/2025,21/10/2025,Sydney DC,Melbourne,VIC,Coastline Couriers,Express,255.3,158.04,Delivered
+SHP-00277,19/11/2025,21/11/2025,21/11/2025,Melbourne DC,Ballarat,VIC,Outback Linehaul,Standard,94.9,78.38,Delivered
+SHP-00342,27/07/2025,29/07/2025,28/07/2025,Brisbane DC,Ballarat,VIC,Outback Linehaul,Standard,104.6,89.65,Delivered
+SHP-00420,09/07/2025,15/07/2025,,Melbourne DC,Darwin,NT,Redback Transport,Standard,90.6,157.21,Cancelled
+SHP-00074,01/11/2025,03/11/2025,02/11/2025,Melbourne DC,Canberra,ACT,Outback Linehaul,Standard,60.2,58.95,Delivered
+SHP-00431,05/09/2025,07/09/2025,07/09/2025,Sydney DC,Ballarat,Victoria,Wattle Express,Standard,165.3,124.83,Delivered
+SHP-00826,05/11/2025,07/11/2025,09/11/2025,Brisbane DC,Wollongong,nsw,OUTBACK LINEHAUL,Standard,694.8,448.6,Delivered
+SHP-00746,01/12/2025,02/12/2025,02/12/2025,Melbourne DC,Brisbane,QLD,Redback Transport,Standard,83.2,63.98,Delivered
+SHP-00170,11/08/2025,13/08/2025,13/08/2025,Melbourne DC,Gold Coast,QLD,Wattle Express,Standard,21.5,37.33,Delivered
+SHP-00589,09/07/2025,10/07/2025,10/07/2025,Melbourne DC,Sydney,NSW,Coastline Couriers,Express,268.8,N/A,Delivered
+SHP-00725,05/10/2025,09/10/2025,12/10/2025,Melbourne DC,Perth,WA,Redback Transport,Standard,23.2,47.84,Delivered
+SHP-00198,25/12/2025,26/12/2025,26/12/2025,Sydney DC,Newcastle,NSW,Wattle Express,Express,31.8,58.49,Delivered
+SHP-00858,13/12/2025,16/12/2025,,Melbourne DC,Hobart,TAS,Wattle Express,Express,72.1,140.68,In Transit
+SHP-00841,11/11/2025,14/11/2025,,Melbourne DC,Adelaide,SA,Redback Transport,Standard,60.3,79.55,Cancelled
+SHP-00987,20/09/2025,21/09/2025,24/09/2025,Sydney DC,Sydney,NSW,Redback Transport,Standard,101.9,61.71,Delivered
+SHP-00077,06/10/2025,09/10/2025,,Sydney DC,Cairns,QLD,Outback Linehaul,Express,379.7,653.82,In Transit
+SHP-00486,17/11/2025,18/11/2025,19/11/2025,Melbourne DC,Brisbane,QLD,Coastline Couriers,Standard,95.3,55.05,Delivered
+SHP-00882,16/12/2025,17/12/2025,,Sydney DC,Melbourne,VIC,Outback Linehaul,Express,53.1,56.54,Cancelled
+SHP-00990,16/08/2025,21/08/2025,22/08/2025,Brisbane DC,Darwin,NT,WATTLE EXP,Express,468.4,971.77,Delivered
+SHP-00997,26/07/2025,28/07/2025,28/07/2025,Melbourne DC,Canberra,ACT,Redback Transport,Standard,62.6,57.89,Delivered
+SHP-00777,15/09/2025,17/09/2025,17/09/2025,Brisbane DC,Gold Coast,QLD,Wattle Express,Standard,22.7,46.21,Delivered
+SHP-00605,16/12/2025,18/12/2025,18/12/2025,Brisbane DC,Canberra,ACT,Coastline Couriers,Standard,33.0,40.34,Delivered
+SHP-00004,19/11/2025,23/11/2025,23/11/2025,Brisbane DC,Dubbo,NSW,Outback Linehaul ,Standard,99.9,130.58,Delivered
+SHP-00910,08/12/2025,09/12/2025,10/12/2025,Brisbane DC,Melbourne,VIC,Outback Linehaul,Standard,20.2,28.58,Delivered
+SHP-00559,10/09/2025,12/09/2025,,Sydney DC,Wollongong,NSW,Wattle Express,Standard,0,57.75,In Transit
+SHP-00893,02/08/2025,03/08/2025,09/08/2025,Brisbane DC,Townsville,QLD,wattle express,Express,14.9,45.74,Delivered
+SHP-00460,21/11/2025,25/11/2025,27/11/2025,Brisbane DC,Hobart,TAS,Redback Transport,Standard,98.8,N/A,Delivered
+SHP-00595,20/09/2025,21/09/2025,21/09/2025,Brisbane DC,Melbourne,VIC,Outback Linehaul,Standard,20.4,39.54,Delivered
+SHP-00568,11/11/2025,15/11/2025,15/11/2025,Brisbane DC,Dubbo,NSW,Coastline Couriers,Standard,35.3,66.4,Delivered
+SHP-00629,05/09/2025,06/09/2025,,Sydney DC,Brisbane,QLD,Wattle Express,Standard,449.1,188.74,Cancelled
+SHP-00945,10/09/2025,16/09/2025,,Melbourne DC,Darwin,NT,Wattle Express ,Standard,27.5,62.24,In Transit
+SHP-00645,28/12/2025,29/12/2025,29/12/2025,Brisbane DC,Melbourne,VIC,Redback Transport,Standard,62.1,44.09,Delivered
+SHP-00035,15/09/2025,19/09/2025,19/09/2025,Melbourne DC,Cairns,QLD,Coastline Couriers,Standard,53.8,81.09,Delivered
+SHP-00911,06/07/2025,07/07/2025,07/07/2025,Melbourne DC,Brisbane,QLD,Wattle Express,Standard,51.2,51.01,Delivered
+SHP-00567,18/07/2025,19/07/2025,20/07/2025,Brisbane DC,Melbourne,vic,Wattle Express ,Standard,37.9,35.56,Delivered
+SHP-00539,09/07/2025,12/07/2025,12/07/2025,Melbourne DC,Adelaide,SA,Wattle Express,Standard,43.5,59.41,Delivered
+SHP-00615,31/10/2025,04/11/2025,04/11/2025,Sydney DC,Townsville,QLD,Redback Transport,Standard,201.5,246.08,Delivered
+SHP-00387,30/08/2025,31/08/2025,31/08/2025,Sydney DC,Brisbane,QLD,Outback Linehaul,Standard,24.6,43.54,Delivered
+SHP-00191,23/11/2025,24/11/2025,24/11/2025,Melbourne DC,Melbourne,VIC,Wattle Express,Standard,8.2,37.37,Delivered
+SHP-00955,2025-09-14,2025-09-18,2025-09-20,Brisbane DC,Perth,WA,Coastline Couriers,Standard,53.3,82.34,Delivered
+SHP-00695,15/10/2025,16/10/2025,16/10/2025,Melbourne DC,Ballarat,VIC,Redback Transport,Express,42.2,59.91,Delivered
+SHP-00520,26/08/2025,30/08/2025,30/08/2025,Brisbane DC,Hobart,TAS,Outback Linehaul,Standard,135.0,182.42,Delivered
+SHP-00414,16/12/2025,17/12/2025,17/12/2025,Sydney DC,Newcastle,NSW,Coastline Couriers,Express,27.3,55.34,Delivered
+SHP-00764,08/09/2025,10/09/2025,10/09/2025,Brisbane DC,Wollongong,NSW,Redback Transport,Standard,19.8,46.41,Delivered
+SHP-00666,22/11/2025,24/11/2025,24/11/2025,Brisbane DC,Canberra,ACT,Wattle Express,Standard,26.9,44.69,Delivered
+SHP-00579,21/08/2025,25/08/2025,31/08/2025,Melbourne DC,Townsville,QLD,Redback Transport,Standard,119.8,164.99,Delivered
+SHP-00829,22/12/2025,26/12/2025,29/12/2025,Melbourne DC,Perth,WA,Redback Transport,Standard,36.1,67.3,Delivered
+SHP-00928,07/09/2025,11/09/2025,11/09/2025,Melbourne DC,Perth,WA,Wattle Express,Standard,17.4,43.95,Delivered
+SHP-00298,27/11/2025,01/12/2025,01/12/2025,Melbourne DC,Hobart,TAS,Redback Transport,Standard,28.7,61.86,Delivered
+SHP-00290,23/11/2025,26/11/2025,28/11/2025,Melbourne DC,Perth,WA,Wattle Express,Express,133.4,246.96,Delivered
+SHP-00756,09/10/2025,11/10/2025,10/10/2025,Brisbane DC,Geelong,VIC,Redback Transport,Standard,93.0,85.58,Delivered
+SHP-00618,17/08/2025,23/08/2025,25/08/2025,Melbourne DC,Darwin,Northern Territory,Coastline Couriers,Standard,70.3,116.66,Delivered
+SHP-00774,24/08/2025,28/08/2025,27/08/2025,Sydney DC,Townsville,QLD,Wattle Express,Standard,35.6,73.16,Delivered
+SHP-00598,2025-12-20,2025-12-23,2025-12-25,Brisbane DC,Hobart,TAS,coastline couriers,Express,122.9,$230.20,Delivered
+SHP-00150,2025-10-21,2025-10-27,2025-10-27,Melbourne DC,Darwin,NT,Wattle Express,Standard,84.7,145.12,Delivered
+SHP-00897,30/08/2025,02/09/2025,01/09/2025,Sydney DC,Townsville,qld,Redback Transport,Express,284.0,$495.09,Delivered
+SHP-00590,01/10/2025,04/10/2025,04/10/2025,Brisbane DC,Perth,WA,Redback Transport,,164.5,305.07,Delivered
+SHP-00720,18/12/2025,19/12/2025,,Melbourne DC,Brisbane,QLD,Wattle Express,Standard,308.7,131.38,Cancelled
+SHP-00083,12/09/2025,14/09/2025,14/09/2025,Brisbane DC,Newcastle,NSW,Outback Linehaul,Standard,39.0,47.16,Delivered
+SHP-00788,27/11/2025,30/11/2025,30/11/2025,Brisbane DC,Adelaide,SA,Wattle Express,Standard,110.2,114.29,Delivered
+SHP-00936,2025-11-27,2025-11-30,2025-11-29,Brisbane DC,Adelaide,SA,Outback Linehaul ,Standard,211.8,214.36,Delivered
+SHP-00111,28/09/2025,02/10/2025,02/10/2025,Brisbane DC,Dubbo,NSW,REDBACK,Standard,41.4,68.5,Delivered
+SHP-00108,29/09/2025,30/09/2025,30/09/2025,Brisbane DC,Brisbane,QLD,Redback Transport ,Express,55.6,50.36,Delivered
+SHP-00075,14/10/2025,15/10/2025,14/10/2025,Brisbane DC,Brisbane,QLD,Coastline Couriers,Standard,39.5,$46.14,Delivered
+SHP-00920,22/08/2025,23/08/2025,23/08/2025,Brisbane DC,Wollongong,NSW,Wattle Express,Express,58.8,78.42,Delivered
+SHP-00937,13/11/2025,17/11/2025,16/11/2025,Sydney DC,Hobart,tas,Redback Transport,Standard,46.9,80.22,Delivered
+SHP-00593,29/09/2025,01/10/2025,01/10/2025,Sydney DC,Geelong,VIC,Coastline Couriers,Standard,61.9,57.92,Delivered
+SHP-00461,24/09/2025,28/09/2025,28/09/2025,Melbourne DC,Cairns,QLD,Coastline Couriers,Standard,126.0,171.11,Delivered
+SHP-00890,04/08/2025,05/08/2025,05/08/2025,Melbourne DC,Melbourne,VIC,Coastline Couriers,Standard,15.2,34.74,Delivered
+SHP-00245,15/11/2025,19/11/2025,20/11/2025,Melbourne DC,Hobart,TAS,Coastline Couriers,Standard,36.6,63.31,Delivered
+SHP-00207,28/07/2025,30/07/2025,03/08/2025,Sydney DC,Canberra,ACT,Coastline Couriers,Standard,33.7,52.28,Delivered
+SHP-00696,2025-09-29,2025-09-30,2025-09-29,Brisbane DC,Sydney,NSW,Redback Transport,Standard,247.5,111.12,Delivered
+SHP-00586,12/11/2025,15/11/2025,15/11/2025,Brisbane DC,Dubbo,NSW,Redback Transport,Express,131.6,241.84,Delivered
+SHP-00832,20/09/2025,24/09/2025,24/09/2025,Melbourne DC,Hobart,TAS,WATTLE EXP,Standard,121.1,157.39,Delivered
+SHP-00223,03/07/2025,08/07/2025,12/07/2025,Melbourne DC,Darwin,Northern Territory,Coastline Couriers,Express,283.7,601.92,Delivered
+SHP-00253,01/09/2025,03/09/2025,03/09/2025,Melbourne DC,Ballarat,VIC,Coastline Couriers,Standard,35.5,53.89,Delivered
+SHP-00927,30/08/2025,01/09/2025,03/09/2025,Brisbane DC,Gold Coast,QLD,Wattle Express,Standard,28.4,45.18,Delivered
+SHP-00996,28/11/2025,02/12/2025,03/12/2025,Melbourne DC,Cairns,QLD,Redback Transport,,307.9,358.81,Delivered
+SHP-00524,02/09/2025,04/09/2025,04/09/2025,Melbourne DC,Gold Coast,QLD,Wattle Express,Standard,293.5,198.33,Delivered
+SHP-00866,03/07/2025,07/07/2025,06/07/2025,Melbourne DC,Dubbo,NSW,Wattle Express,Standard,42.0,77.06,Delivered
+SHP-00410,14/09/2025,16/09/2025,16/09/2025,Melbourne DC,Newcastle,NSW,Redback Transport,Standard,73.7,71.25,Delivered
+SHP-00837,05/12/2025,07/12/2025,07/12/2025,Sydney DC,Ballarat,VIC,Wattle Express,Standard,254.2,177.27,Delivered
+SHP-00817,19/11/2025,22/11/2025,24/11/2025,Melbourne DC,Hobart,TAS,Coastline Couriers,Express,0,215.07,Delivered
+SHP-00838,24/10/2025,28/10/2025,,Brisbane DC,Hobart,TAS,Wattle Express,Standard,301.4,361.12,In Transit
+SHP-00203,30/12/2025,01/01/2026,05/01/2026,Brisbane DC,Wollongong,NSW,Wattle Express,Standard,48.6,49.24,Delivered
+SHP-00757,16/08/2025,18/08/2025,18/08/2025,Sydney DC,Dubbo,NSW,Wattle Express,Standard,34.2,43.61,Delivered
+SHP-00943,25/09/2025,26/09/2025,26/09/2025,Brisbane DC,Brisbane,QLD,Coastline Couriers,Standard,145.3,77.39,Delivered
+SHP-00640,17/10/2025,18/10/2025,,Brisbane DC,Gold Coast,QLD,Wattle Express,Express,39.4,60.78,Cancelled
+SHP-00008,21/11/2025,27/11/2025,26/11/2025,Brisbane DC,Darwin,NT,Wattle Express,Standard,185.4,273.58,Delivered
+SHP-00051,31/07/2025,02/08/2025,02/08/2025,Brisbane DC,Townsville,QLD,Outback Linehaul,Standard,44.1,52.02,Delivered
+SHP-00020,01/07/2025,05/07/2025,,Sydney DC,Perth,WA,Outback Linehaul,Standard,12.4,40.47,Cancelled
+SHP-00196,26/10/2025,29/10/2025,29/10/2025,Melbourne DC,Perth,WA,Wattle Express,Express,11.1,39.52,Delivered
+SHP-00103,18/09/2025,20/09/2025,20/09/2025,Brisbane DC,Gold Coast,QLD,Wattle Express,Standard,248.8,175.29,Delivered
+SHP-00533,25/12/2025,30/12/2025,30/12/2025,Melbourne DC,Darwin,NT,Coastline Couriers,Express,23.4,70.07,Delivered
+SHP-00871,25/10/2025,27/10/2025,27/10/2025,Brisbane DC,Cairns,QLD,Coastline Couriers,Standard,151.2,116.17,Delivered
+SHP-00716,25/12/2025,28/12/2025,31/12/2025,Brisbane DC,Perth,WA,Coastline Couriers,Express,211.6,376.81,Delivered
+SHP-00255,11/11/2025,12/11/2025,11/11/2025,Sydney DC,Gold Coast,QLD,Wattle Express,Express,80.3,106.73,Delivered
+SHP-00723,01/11/2025,07/11/2025,06/11/2025,Brisbane DC,Darwin,NT,Outback Linehaul,Standard,46.7,89.39,Delivered
+SHP-00200,07/10/2025,11/10/2025,12/10/2025,Brisbane DC,Perth,WA,Coastline Couriers,Standard,69.9,97.7,Delivered
+SHP-00909,12/12/2025,16/12/2025,18/12/2025,Sydney DC,Cairns,QLD,Wattle Express,Standard,82.0,115.48,Delivered
+SHP-00687,13/12/2025,15/12/2025,14/12/2025,Brisbane DC,Wollongong,NSW,wattle express,Standard,11.9,35.02,Delivered
+SHP-00457,2025-12-04,2025-12-08,2025-12-08,Brisbane DC,Hobart,TAS,Redback Transport,,61.5,101.66,Delivered
+SHP-00236,14/12/2025,17/12/2025,17/12/2025,Sydney DC,Adelaide,SA,Wattle Express,Standard,277.4,262.23,Delivered
+SHP-00680,11/07/2025,15/07/2025,15/07/2025,Melbourne DC,Hobart,TAS,Redback Transport,Standard,0,151.57,Delivered
+SHP-00977,04/09/2025,05/09/2025,05/09/2025,Brisbane DC,Townsville,QLD,Redback Transport,Express,109.4,$122.40,Delivered
+SHP-00047,06/10/2025,08/10/2025,07/10/2025,Melbourne DC,Ballarat,VIC,redback transport,Standard,44.0,46.69,Delivered
+SHP-00554,02/11/2025,03/11/2025,03/11/2025,Sydney DC,Melbourne,VIC,Redback Transport,Standard,32.3,34.62,Delivered
+SHP-00241,01/12/2025,03/12/2025,03/12/2025,Sydney DC,Gold Coast,QLD,Coastline Couriers,Standard,321.3,217.3,Delivered
+SHP-00767,03/07/2025,07/07/2025,07/07/2025,Brisbane DC,Perth,WA,Redback Transport,Standard,18.6,44.47,Delivered
+SHP-00411,14/09/2025,16/09/2025,15/09/2025,Brisbane DC,Geelong,VIC,Wattle Express,Standard,53.0,52.08,Delivered
+SHP-00809,18/10/2025,20/10/2025,,Melbourne DC,Canberra,ACT,Outback Linehaul,Standard,45.8,62.4,In Transit
+SHP-00498,2025-11-30,2025-12-02,2025-12-02,Sydney DC,Newcastle,NSW,Wattle Express,Standard,96.1,90.51,Delivered
+SHP-00591,30/08/2025,31/08/2025,31/08/2025,Melbourne DC,Gold Coast,QLD,Redback Transport,Express,380.6,375.73,Delivered
+SHP-00864,11/07/2025,12/07/2025,18/07/2025,Melbourne DC,Newcastle,NSW,Outback Linehaul,Express,107.3,127.88,Delivered
+SHP-00532,27/09/2025,01/10/2025,01/10/2025,Melbourne DC,Hobart,TAS,Wattle Express,Standard,60.4,98.82,Delivered
+SHP-00067,24/07/2025,28/07/2025,28/07/2025,Sydney DC,Hobart,TAS,Coastline Couriers,Standard,422.6,489.81,Delivered
+SHP-00604,06/09/2025,09/09/2025,09/09/2025,Melbourne DC,Adelaide,SA,Outback Linehaul,Standard,69.9,N/A,Delivered
+SHP-00722,28/10/2025,29/10/2025,29/10/2025,Sydney DC,Brisbane,QLD,Redback Transport,Standard,49.5,41.87,Delivered
+SHP-00496,26/07/2025,28/07/2025,27/07/2025,Melbourne DC,Gold Coast,QLD,Redback Transport ,Standard,358.1,245.87,Delivered
+SHP-00422,09/08/2025,10/08/2025,10/08/2025,Brisbane DC,Melbourne,VIC,Wattle Express,Standard,7.5,24.0,Delivered
+SHP-00354,09/10/2025,11/10/2025,11/10/2025,Melbourne DC,Canberra,ACT,Coastline Couriers,Standard,21.5,34.26,Delivered
+SHP-00921,07/09/2025,09/09/2025,09/09/2025,Brisbane DC,Townsville,QLD,OUTBACK LINEHAUL,Standard,154.3,116.78,Delivered
+SHP-00653,26/07/2025,28/07/2025,28/07/2025,Brisbane DC,Cairns,QLD,Redback Transport,Standard,44.1,51.06,Delivered
+SHP-00148,12/07/2025,14/07/2025,,Melbourne DC,Newcastle,NSW,Outback Linehaul,Standard,117.8,93.84,In Transit
+SHP-00001,27/08/2025,31/08/2025,01/09/2025,Brisbane DC,Dubbo,NSW,Wattle Express,Standard,77.0,106.11,Delivered
+SHP-00658,06/12/2025,11/12/2025,11/12/2025,Brisbane DC,Darwin,NT,Wattle Express,Express,41.8,114.84,Delivered
+SHP-00312,30/08/2025,01/09/2025,01/09/2025,Melbourne DC,Ballarat,VIC,Coastline Couriers,Standard,318.6,213.4,Delivered
+SHP-00552,20/07/2025,22/07/2025,22/07/2025,Melbourne DC,Newcastle,NSW,Wattle Express,Standard,184.7,133.33,Delivered
+SHP-00268,15/07/2025,19/07/2025,25/07/2025,Melbourne DC,Townsville,QLD,Wattle Express,Standard,39.2,73.87,Delivered
+SHP-00098,14/09/2025,16/09/2025,16/09/2025,Brisbane DC,Cairns,QLD,Redback Transport,Standard,111.2,96.54,Delivered
+SHP-00657,22/07/2025,23/07/2025,23/07/2025,Brisbane DC,Melbourne,VIC,Redback Transport,Standard,171.0,86.21,Delivered
+SHP-00797,04/09/2025,05/09/2025,,Melbourne DC,Brisbane,QLD,Coastline Couriers,Standard,-1010.5,385.35,Cancelled
+SHP-00441,03/08/2025,05/08/2025,05/08/2025,Brisbane DC,Gold Coast,QLD,Wattle Express,Standard,101.6,89.91,Delivered
+SHP-00227,21/10/2025,22/10/2025,24/10/2025,Melbourne DC,Gold Coast,QLD,redback transport,Express,12.1,41.23,Delivered
+SHP-00856,28/11/2025,30/11/2025,29/11/2025,Brisbane DC,Gold Coast,QLD,Outback Linehaul,Standard,55.4,62.18,Delivered
+SHP-00328,25/12/2025,29/12/2025,01/01/2026,Melbourne DC,Perth,WA,Redback Transport ,Standard,251.6,298.76,Delivered
+SHP-00454,10/07/2025,12/07/2025,14/07/2025,Sydney DC,Geelong,vic,Wattle Express ,Standard,50.1,51.69,Delivered
+SHP-00660,07/11/2025,09/11/2025,,Sydney DC,Gold Coast,QLD,Outback Linehaul,Standard,27.6,41.7,In Transit
+SHP-00497,16/08/2025,18/08/2025,19/08/2025,Brisbane DC,Ballarat,VIC,Redback Transport,Standard,59.9,60.19,Delivered
+SHP-00691,22/07/2025,24/07/2025,24/07/2025,Sydney DC,Gold Coast,QLD,Coastline Couriers,Standard,33.2,44.46,Delivered
+SHP-00110,12/11/2025,16/11/2025,16/11/2025,Melbourne DC,Dubbo,NSW,Wattle Express,Standard,9.5,31.6,Delivered
+SHP-00799,20/10/2025,24/10/2025,24/10/2025,Brisbane DC,Perth,WA,Wattle Express,Standard,65.9,104.72,Delivered
+SHP-00531,16/11/2025,18/11/2025,18/11/2025,Brisbane DC,Ballarat,VIC,Wattle Express,Standard,342.0,230.01,Delivered
+SHP-00523,28/08/2025,30/08/2025,29/08/2025,Brisbane DC,Geelong,VIC,Coastline Couriers,Standard,136.1,108.76,Delivered
+SHP-00316,16/07/2025,18/07/2025,,Melbourne DC,Geelong,VIC,Wattle Express ,Standard,120.7,106.09,Cancelled
+SHP-00647,11/09/2025,14/09/2025,13/09/2025,Sydney DC,Hobart,tas,Wattle Express,Express,63.9,132.22,Delivered
+SHP-00855,28/10/2025,31/10/2025,30/10/2025,Sydney DC,Adelaide,SA,Coastline Couriers,Standard,159.1,158.2,Delivered
+SHP-00048,14/12/2025,16/12/2025,16/12/2025,Brisbane DC,Newcastle,NSW,Outback Linehaul,Standard,36.1,51.7,Delivered
+SHP-00904,10/08/2025,11/08/2025,10/08/2025,Melbourne DC,Wollongong,NSW,Wattle Express,Express,240.0,247.4,Delivered
+SHP-00127,18/11/2025,19/11/2025,,Sydney DC,Sydney,NSW,Wattle Express,Express,89.3,78.53,In Transit
+SHP-00249,15/07/2025,17/07/2025,17/07/2025,Melbourne DC,Wollongong,NSW,Redback Transport,Standard,431.8,280.81,Delivered
+SHP-00324,24/10/2025,26/10/2025,26/10/2025,Brisbane DC,Canberra,ACT,Coastline Couriers,Standard,20.2,41.62,Delivered
+SHP-00852,24/10/2025,28/10/2025,29/10/2025,Sydney DC,Hobart,TAS,Redback Transport,Standard,416.2,487.29,Delivered
+SHP-00295,04/10/2025,05/10/2025,05/10/2025,Sydney DC,Sydney,NSW,Redback Transport,Standard,47.0,37.41,Delivered
+SHP-00692,05/08/2025,07/08/2025,,Brisbane DC,Gold Coast,QLD,Wattle Express,Standard,298.2,212.61,Cancelled
+SHP-00476,28/07/2025,01/08/2025,01/08/2025,Brisbane DC,Dubbo,NSW,Redback Transport,Standard,72.6,106.06,Delivered
+SHP-00719,11/07/2025,15/07/2025,15/07/2025,Melbourne DC,Cairns,QLD,Wattle Express,Standard,110.1,152.1,Delivered
+SHP-00437,21/12/2025,23/12/2025,23/12/2025,Sydney DC,Wollongong,NSW,Coastline Couriers,Standard,49.5,56.1,Delivered
+SHP-00782,06/09/2025,07/09/2025,,Brisbane DC,Geelong,VIC,WATTLE EXP,Express,7.6,29.82,Cancelled
+SHP-00848,05/09/2025,09/09/2025,12/09/2025,Brisbane DC,Perth,WA,Outback Linehaul,Standard,40.3,70.89,Delivered
+SHP-00557,20/07/2025,23/07/2025,22/07/2025,Sydney DC,Hobart,TAS,Coastline Couriers,Express,169.0,299.74,Delivered
+SHP-00398,22/10/2025,23/10/2025,23/10/2025,Melbourne DC,Canberra,ACT,Redback Transport,Express,42.3,58.19,Delivered
+SHP-00459,04/12/2025,06/12/2025,08/12/2025,Brisbane DC,Canberra,ACT,Redback Transport,Standard,83.1,82.58,Delivered
+SHP-00798,15/12/2025,19/12/2025,19/12/2025,Brisbane DC,Dubbo,NSW,Coastline Couriers ,Standard,124.9,161.42,Delivered
+SHP-00364,16/08/2025,17/08/2025,17/08/2025,Brisbane DC,Melbourne,VIC,Coastline Couriers,Express,112.9,86.07,Delivered
+SHP-00180,16/11/2025,19/11/2025,19/11/2025,Melbourne DC,Perth,WA,Wattle Express,Express,22.8,65.55,Delivered
+SHP-00178,25/08/2025,26/08/2025,29/08/2025,Melbourne DC,Sydney,NSW,Redback Transport,Express,130.9,89.63,Delivered
+SHP-00661,21/09/2025,27/09/2025,27/09/2025,Melbourne DC,Darwin,NT,Wattle Express,Standard,46.2,92.46,Delivered
+SHP-00709,26/07/2025,28/07/2025,01/08/2025,Melbourne DC,Geelong,VIC,Wattle Express,Standard,14.0,28.57,Delivered
+SHP-00478,30/12/2025,31/12/2025,30/12/2025,Brisbane DC,Brisbane,QLD,Wattle Express,Standard,49.5,44.0,Delivered
+SHP-00063,23/12/2025,25/12/2025,25/12/2025,Brisbane DC,Townsville,QLD,Coastline Couriers,Standard,51.7,60.73,Delivered
+SHP-00980,16/09/2025,22/09/2025,26/09/2025,Brisbane DC,Darwin,NT,Redback Transport,Standard,49.0,93.27,Delivered
+SHP-00018,28/07/2025,30/07/2025,29/07/2025,Sydney DC,Dubbo,NSW,Wattle Express,Standard,33.8,47.22,Delivered
+SHP-00085,03/08/2025,07/08/2025,07/08/2025,Melbourne DC,Cairns,QLD,Coastline Couriers,Standard,115.7,159.73,Delivered
+SHP-00556,31/07/2025,04/08/2025,04/08/2025,Melbourne DC,Cairns,QLD,Wattle Express,Standard,101.4,134.69,Delivered
+SHP-00045,2025-07-08,2025-07-10,2025-07-09,Sydney DC,Canberra,ACT,Wattle Express,Standard,584.2,384.31,Delivered
+SHP-00356,30/09/2025,01/10/2025,01/10/2025,Brisbane DC,Melbourne,VIC,Coastline Couriers,Standard,22.9,28.66,Delivered
+SHP-00322,15/12/2025,20/12/2025,21/12/2025,Melbourne DC,Darwin,NT,Redback Transport,Express,13.5,56.62,Delivered
+SHP-00413,18/07/2025,22/07/2025,22/07/2025,Melbourne DC,Cairns,QLD,Wattle Express,,137.4,178.42,Delivered
+SHP-00504,18/07/2025,19/07/2025,25/07/2025,Melbourne DC,Canberra,Australian Capital Territory,Redback Transport,,18.9,51.88,Delivered
+SHP-00204,03/08/2025,09/08/2025,13/08/2025,Melbourne DC,Darwin,NT,Redback Transport ,Standard,82.1,142.6,Delivered
+SHP-00473,28/10/2025,29/10/2025,04/11/2025,Brisbane DC,Wollongong,NSW,Outback Linehaul,Express,27.1,54.06,Delivered
+SHP-00112,15/08/2025,16/08/2025,,Brisbane DC,Melbourne,VIC,Coastline Couriers,Standard,96.4,62.2,In Transit
+SHP-00394,25/07/2025,27/07/2025,27/07/2025,Brisbane DC,Wollongong,NSW,Wattle Express,Standard,19.8,N/A,Delivered
+SHP-00064,17/09/2025,18/09/2025,18/09/2025,Melbourne DC,Melbourne,VIC,Wattle Express,Standard,55.9,44.13,Delivered
+SHP-00808,30/12/2025,01/01/2026,01/01/2026,Brisbane DC,Adelaide,SA,Outback Linehaul,,110.2,162.72,Delivered
+SHP-00670,20/07/2025,21/07/2025,21/07/2025,Brisbane DC,Brisbane,QLD,Outback Linehaul ,Standard,30.5,32.13,Delivered
+SHP-00970,14/12/2025,16/12/2025,15/12/2025,Brisbane DC,Canberra,ACT,Redback Transport,Standard,78.1,$81.75,Delivered
+SHP-00117,17/07/2025,19/07/2025,18/07/2025,Melbourne DC,Newcastle,NSW,Coastline Couriers,Standard,20.0,41.85,Delivered
+SHP-00975,02/07/2025,06/07/2025,07/07/2025,Melbourne DC,Hobart,TAS,Wattle Express,Standard,72.8,101.0,Delivered
+SHP-00576,05/11/2025,09/11/2025,09/11/2025,Melbourne DC,Dubbo,NSW,Coastline Couriers,Standard,32.0,69.74,Delivered
+SHP-00962,02/09/2025,03/09/2025,02/09/2025,Melbourne DC,Sydney,NSW,Wattle Express ,Express,87.9,77.26,Delivered
+SHP-00218,10/10/2025,12/10/2025,12/10/2025,Melbourne DC,Geelong,VIC,Wattle Express,Standard,58.2,54.99,Delivered
+SHP-00724,01/11/2025,04/11/2025,04/11/2025,Brisbane DC,Hobart,TAS,Coastline Couriers ,Express,79.3,161.74,Delivered
+SHP-00483,24/08/2025,28/08/2025,30/08/2025,Brisbane DC,Perth,WA,Redback Transport,Standard,115.1,152.01,Delivered
+SHP-00434,23/07/2025,27/07/2025,26/07/2025,Sydney DC,Cairns,QLD,Redback Transport,Standard,92.4,122.24,Delivered
+SHP-00900,13/12/2025,17/12/2025,16/12/2025,Sydney DC,Perth,WA,Wattle Express,Standard,255.4,311.79,Delivered
+SHP-00238,19/09/2025,21/09/2025,20/09/2025,Melbourne DC,Wollongong,nsw,Coastline Couriers ,Standard,368.9,243.34,Delivered
+SHP-00164,21/07/2025,24/07/2025,24/07/2025,Sydney DC,Townsville,QLD,Wattle Express,Express,108.4,211.28,Delivered
+SHP-00814,19/07/2025,21/07/2025,21/07/2025,Melbourne DC,Newcastle,NSW,Coastline Couriers,Standard,21.3,33.96,Delivered
+SHP-00908,22/08/2025,23/08/2025,19/08/2025,Sydney DC,Sydney,NSW,Coastline Couriers,Standard,46.2,44.37,Delivered
+SHP-00034,04/09/2025,08/09/2025,08/09/2025,Brisbane DC,Dubbo,NSW,Redback Transport,Standard,53.2,88.48,Delivered
+SHP-00602,06/10/2025,08/10/2025,08/10/2025,Brisbane DC,Newcastle,NSW,Wattle Express,Standard,24.4,39.73,Delivered
+SHP-00644,10/12/2025,14/12/2025,13/12/2025,Brisbane DC,Perth,WA,Outback Linehaul,Standard,123.2,157.96,Delivered
+SHP-00781,20/10/2025,24/10/2025,25/10/2025,Melbourne DC,Hobart,Tasmania,Outback Linehaul,Standard,113.9,147.58,Delivered
+SHP-00487,10/09/2025,12/09/2025,13/09/2025,Melbourne DC,Wollongong,NSW,Wattle Express,Standard,23.0,43.76,Delivered
+SHP-00439,07/08/2025,08/08/2025,08/08/2025,Brisbane DC,Melbourne,VIC,Redback Transport,Express,35.3,52.76,Delivered
+SHP-00248,07/09/2025,09/09/2025,10/09/2025,Brisbane DC,Gold Coast,QLD,Wattle Express,Standard,42.7,53.48,Delivered
+SHP-00078,23/12/2025,25/12/2025,25/12/2025,Brisbane DC,Newcastle,NSW,Coastline Couriers ,Standard,59.6,65.27,Delivered
+SHP-00463,21/12/2025,23/12/2025,23/12/2025,Melbourne DC,Newcastle,NSW,Outback Linehaul,Standard,79.7,81.56,Delivered
+SHP-00541,24/11/2025,25/11/2025,24/11/2025,Melbourne DC,Canberra,ACT,Outback Linehaul,Express,50.4,72.54,Delivered
+SHP-00430,22/07/2025,24/07/2025,25/07/2025,Sydney DC,Ballarat,VIC,Coastline Couriers,Standard,22.4,33.78,Delivered
+SHP-00338,28/09/2025,02/10/2025,05/10/2025,Sydney DC,Hobart,TAS,Redback Transport,Standard,46.1,84.96,Delivered
+SHP-00519,20/08/2025,26/08/2025,26/08/2025,Sydney DC,Darwin,NT,Coastline Couriers,Standard,126.4,192.11,Delivered
+SHP-00333,24/10/2025,26/10/2025,26/10/2025,Melbourne DC,Ballarat,VIC,Coastline Couriers,Standard,156.5,117.46,Delivered
+SHP-00846,19/08/2025,22/08/2025,22/08/2025,Sydney DC,Hobart,TAS,wattle express,Express,200.8,353.25,Delivered
+SHP-00189,11/09/2025,15/09/2025,15/09/2025,Sydney DC,Perth,WA,Outback Linehaul,Standard,42.0,79.44,Delivered
+SHP-00506,07/10/2025,09/10/2025,08/10/2025,Brisbane DC,Ballarat,VIC,Wattle Express,Standard,349.7,235.21,Delivered
+SHP-00033,05/09/2025,07/09/2025,07/09/2025,Brisbane DC,Cairns,QLD,Outback Linehaul,Standard,21.9,39.69,Delivered
+SHP-00659,12/07/2025,14/07/2025,14/07/2025,Melbourne DC,Ballarat,VIC,Coastline Couriers,Standard,40.1,45.9,Delivered
+SHP-00833,24/08/2025,25/08/2025,29/08/2025,Sydney DC,Melbourne,VIC,Outback Linehaul,Standard,38.0,33.64,Delivered
+SHP-00810,01/11/2025,05/11/2025,08/11/2025,Sydney DC,Perth,WA,Redback Transport,Standard,191.6,239.0,Delivered
+SHP-00079,08/07/2025,14/07/2025,14/07/2025,Sydney DC,Darwin,NT,Wattle Express,Standard,45.4,84.95,Delivered
+SHP-00860,21/09/2025,25/09/2025,24/09/2025,Sydney DC,Cairns,QLD,Wattle Express,Standard,43.6,71.22,Delivered
+SHP-00183,21/10/2025,23/10/2025,23/10/2025,Melbourne DC,Newcastle,NSW,Wattle Express,Standard,88.1,84.45,Delivered
+SHP-00359,02/11/2025,05/11/2025,05/11/2025,Brisbane DC,Perth,WA,Redback Transport,Express,66.9,132.87,Delivered
+SHP-00323,26/09/2025,28/09/2025,30/09/2025,Melbourne DC,Ballarat,VIC,Coastline Couriers,Standard,147.8,120.19,Delivered
+SHP-00669,14/11/2025,15/11/2025,17/11/2025,Brisbane DC,Brisbane,QLD,Wattle Express,Express,7.9,36.26,Delivered
+SHP-00785,10/09/2025,12/09/2025,,Melbourne DC,Newcastle,NSW,Redback Transport,Standard,102.9,95.17,In Transit
+SHP-00424,24/09/2025,28/09/2025,27/09/2025,Brisbane DC,Perth,WA,wattle express,Standard,348.8,416.42,Delivered
+SHP-00958,07/09/2025,10/09/2025,11/09/2025,Melbourne DC,Hobart,TAS,Redback Transport,Express,40.4,95.25,Delivered
+SHP-00032,18/07/2025,20/07/2025,,Sydney DC,Ballarat,VIC,Redback Transport,Standard,25.8,41.48,In Transit
+SHP-00467,26/07/2025,28/07/2025,28/07/2025,Brisbane DC,Townsville,QLD,Coastline Couriers,Standard,18.5,32.84,Delivered
+SHP-00143,04/11/2025,06/11/2025,06/11/2025,Sydney DC,Ballarat,VIC,Coastline Couriers,Standard,3.4,23.99,Delivered
+SHP-00919,28/09/2025,04/10/2025,04/10/2025,Sydney DC,Darwin,NT,Wattle Express,Standard,25.8,64.69,Delivered
+SHP-00887,01/07/2025,02/07/2025,04/07/2025,Melbourne DC,Sydney,nsw,redback transport,Standard,161.5,90.9,Delivered
+SHP-00734,13/10/2025,15/10/2025,15/10/2025,Sydney DC,Geelong,vic,Outback Linehaul,Standard,131.9,103.54,Delivered
+SHP-00100,30/10/2025,02/11/2025,02/11/2025,Melbourne DC,Adelaide,SA,Outback Linehaul,Standard,44.2,63.16,Delivered
+SHP-00931,07/08/2025,09/08/2025,09/08/2025,Melbourne DC,Canberra,ACT,Wattle Express,Standard,514.1,337.16,Delivered
+SHP-00209,20/09/2025,21/09/2025,20/09/2025,Sydney DC,Canberra,act,REDBACK,Express,45.9,$73.10,Delivered
+SHP-00783,16/08/2025,20/08/2025,20/08/2025,Brisbane DC,Dubbo,NSW,Coastline Couriers,Standard,41.2,65.9,Delivered
+SHP-00584,06/07/2025,08/07/2025,08/07/2025,Brisbane DC,Newcastle,NSW,Outback Linehaul,Standard,217.2,163.83,Delivered
+SHP-00614,2025-10-27,2025-10-29,2025-10-29,Melbourne DC,Wollongong,NSW,Wattle Express,Standard,272.2,193.03,Delivered
+SHP-00221,20/12/2025,22/12/2025,24/12/2025,Brisbane DC,Townsville,QLD,Outback Linehaul,Standard,26.0,$37.72,Delivered
+SHP-00296,30/12/2025,03/01/2026,,Melbourne DC,Cairns,qld,Outback Linehaul,Standard,89.0,125.66,In Transit
+SHP-00857,18/10/2025,22/10/2025,22/10/2025,Melbourne DC,Cairns,QLD,Coastline Couriers,Standard,32.9,70.56,Delivered
+SHP-00543,20/08/2025,21/08/2025,20/08/2025,Sydney DC,Brisbane,Queensland,Coastline Couriers,Express,224.3,145.11,Delivered
+SHP-00800,16/08/2025,17/08/2025,18/08/2025,Sydney DC,Ballarat,VIC,Coastline Couriers,Express,95.2,107.83,Delivered
+SHP-00228,22/08/2025,26/08/2025,26/08/2025,Brisbane DC,Hobart,TAS,Wattle Express,Standard,75.5,105.58,Delivered
+SHP-00681,11/10/2025,15/10/2025,15/10/2025,Melbourne DC,Cairns,QLD,Outback Linehaul,Standard,20.5,50.87,Delivered
+SHP-00114,24/10/2025,27/10/2025,27/10/2025,Sydney DC,Adelaide,SA,Redback Transport,Standard,277.2,263.23,Delivered
+SHP-00776,19/10/2025,21/10/2025,22/10/2025,Brisbane DC,Geelong,VIC,redback transport,Standard,13.6,28.26,Delivered
+SHP-00685,01/09/2025,04/09/2025,04/09/2025,Melbourne DC,Cairns,QLD,coastline couriers,Express,144.8,261.15,Delivered
+SHP-00801,12/10/2025,13/10/2025,13/10/2025,Melbourne DC,Brisbane,QLD,Redback Transport,Standard,86.2,50.48,Delivered
+SHP-00449,21/09/2025,23/09/2025,23/09/2025,Brisbane DC,Ballarat,VIC,Outback Linehaul,,98.0,80.51,Delivered
+SHP-00175,30/11/2025,02/12/2025,08/12/2025,Brisbane DC,Ballarat,VIC,Coastline Couriers,Standard,71.4,76.6,Delivered
+SHP-00795,12/12/2025,13/12/2025,,Melbourne DC,Melbourne,VIC,Wattle Express,Express,12.3,35.95,Cancelled
+SHP-00211,13/10/2025,17/10/2025,19/10/2025,Melbourne DC,Townsville,QLD,Outback Linehaul,Standard,20.8,53.61,Delivered
+SHP-00271,14/08/2025,17/08/2025,17/08/2025,Brisbane DC,Adelaide,SA,Wattle Express ,Standard,493.8,454.24,Delivered
+SHP-00355,05/12/2025,06/12/2025,06/12/2025,Melbourne DC,Sydney,NSW,coastline couriers,Express,60.3,65.89,Delivered
+SHP-00013,2025-11-23,2025-11-27,,Melbourne DC,Townsville,QLD,Wattle Express,Standard,19.2,42.16,In Transit
+SHP-00673,16/07/2025,22/07/2025,22/07/2025,Brisbane DC,Darwin,NT,Coastline Couriers,Standard,90.1,143.16,Delivered
+SHP-00665,10/07/2025,11/07/2025,11/07/2025,Sydney DC,Brisbane,QLD,Outback Linehaul,Express,84.8,68.68,Delivered
+SHP-00625,29/10/2025,30/10/2025,30/10/2025,Melbourne DC,Sydney,NSW,Wattle Express,,102.5,69.7,Delivered
+SHP-00332,11/08/2025,12/08/2025,,Brisbane DC,Newcastle,NSW,Wattle Express,,92.9,104.54,Cancelled
+SHP-00446,11/07/2025,12/07/2025,12/07/2025,Sydney DC,Brisbane,QLD,Redback Transport,Standard,28.4,43.21,Delivered
+SHP-00168,10/07/2025,11/07/2025,,Sydney DC,Geelong,VIC,Redback Transport,Express,48.7,77.88,Cancelled
+SHP-00820,08/07/2025,10/07/2025,11/07/2025,Sydney DC,Adelaide,SA,Coastline Couriers,Express,12.6,N/A,Delivered
+SHP-00917,05/08/2025,06/08/2025,09/08/2025,Brisbane DC,Melbourne,VIC,Redback Transport,Standard,47.1,50.26,Delivered
+SHP-00573,08/12/2025,11/12/2025,14/12/2025,Melbourne DC,Adelaide,SA,Outback Linehaul ,Standard,242.6,227.06,Delivered
+SHP-00050,05/10/2025,06/10/2025,06/10/2025,Brisbane DC,Sydney,NSW,Outback Linehaul,Standard,154.4,77.68,Delivered
+SHP-00511,05/12/2025,07/12/2025,06/12/2025,Sydney DC,Dubbo,NSW,Wattle Express,Standard,14.4,39.71,Delivered
+SHP-00627,18/12/2025,20/12/2025,21/12/2025,Brisbane DC,Ballarat,VIC,wattle express,Standard,80.0,$74.24,Delivered
+SHP-00266,25/11/2025,26/11/2025,26/11/2025,Brisbane DC,Newcastle,NSW,Coastline Couriers,Express,34.5,55.82,Delivered
+SHP-00648,03/12/2025,07/12/2025,13/12/2025,Melbourne DC,Perth,WA,Redback Transport,Standard,224.5,269.18,Delivered
+SHP-00518,20/10/2025,22/10/2025,21/10/2025,Sydney DC,Newcastle,NSW,Coastline Couriers,Standard,157.0,115.94,Delivered
+SHP-00444,21/10/2025,22/10/2025,22/10/2025,Sydney DC,Ballarat,VIC,Wattle Express,Express,40.5,65.57,Delivered
+SHP-00181,15/09/2025,16/09/2025,15/09/2025,Brisbane DC,Brisbane,QLD,Outback Linehaul,,88.2,70.02,Delivered
+SHP-00287,2025-09-23,2025-09-26,2025-10-02,Brisbane DC,Perth,WA,Wattle Express,Express,43.7,99.48,Delivered
+SHP-00372,05/12/2025,08/12/2025,08/12/2025,Sydney DC,Perth,WA,Coastline Couriers,Express,41.7,100.87,Delivered
+SHP-00215,27/07/2025,28/07/2025,28/07/2025,Brisbane DC,Melbourne,VIC,Redback Transport,Standard,29.8,37.26,Delivered
+SHP-00161,16/07/2025,18/07/2025,18/07/2025,Melbourne DC,Canberra,ACT,Outback Linehaul,Standard,58.4,N/A,Delivered
+SHP-00326,31/12/2025,01/01/2026,01/01/2026,Melbourne DC,Ballarat,VIC,Redback Transport,Express,121.7,136.29,Delivered
+SHP-00794,31/07/2025,01/08/2025,03/08/2025,Melbourne DC,Brisbane,QLD,Wattle Express,Standard,27.3,43.69,Delivered
+SHP-00095,02/08/2025,06/08/2025,06/08/2025,Sydney DC,Cairns,QLD,Wattle Express,Standard,56.5,89.85,Delivered
+SHP-00575,09/11/2025,15/11/2025,21/11/2025,Sydney DC,Darwin,Northern Territory,Coastline Couriers,Standard,48.9,94.6,Delivered
+SHP-00891,2025-10-20,2025-10-21,2025-10-21,Brisbane DC,Geelong,VIC,Redback Transport,Express,67.9,86.47,Delivered
+SHP-00082,30/09/2025,02/10/2025,02/10/2025,Melbourne DC,Canberra,ACT,Wattle Express,Standard,56.7,67.0,Delivered
+SHP-00124,01/08/2025,05/08/2025,05/08/2025,Melbourne DC,Dubbo,NSW,Coastline Couriers,Standard,56.8,94.95,Delivered
+SHP-00146,29/12/2025,30/12/2025,30/12/2025,Sydney DC,Melbourne,VIC,Redback Transport,Standard,136.0,77.13,Delivered
+SHP-00968,29/11/2025,30/11/2025,06/12/2025,Sydney DC,Geelong,VIC,Wattle Express,Express,83.5,106.56,Delivered
+SHP-00818,24/08/2025,28/08/2025,01/09/2025,Sydney DC,Perth,WA,Outback Linehaul,Standard,9.8,39.17,Delivered
+SHP-00508,24/10/2025,25/10/2025,,Melbourne DC,Canberra,ACT,Redback Transport,Express,21.5,44.42,In Transit
+SHP-00125,07/07/2025,08/07/2025,08/07/2025,Sydney DC,Brisbane,QLD,Outback Linehaul,Express,54.7,62.68,Delivered
+SHP-00031,26/08/2025,29/08/2025,29/08/2025,Sydney DC,Perth,wa,Outback Linehaul,Express,15.3,48.66,Delivered
+SHP-00019,26/07/2025,31/07/2025,31/07/2025,Sydney DC,Darwin,NT,Outback Linehaul,Express,127.2,284.86,Delivered
+SHP-00107,24/08/2025,26/08/2025,26/08/2025,Brisbane DC,Newcastle,NSW,Wattle Express,Standard,105.9,89.24,Delivered
+SHP-00991,02/09/2025,08/09/2025,08/09/2025,Melbourne DC,Darwin,NT,Wattle Express,Standard,286.7,411.7,Delivered
+SHP-00906,09/12/2025,11/12/2025,11/12/2025,Brisbane DC,Wollongong,NSW,Redback Transport,Standard,22.2,35.32,Delivered
+SHP-00237,03/08/2025,05/08/2025,04/08/2025,Sydney DC,Dubbo,NSW,Wattle Express,Standard,58.1,55.92,Delivered
+SHP-00423,01/11/2025,03/11/2025,03/11/2025,Melbourne DC,Ballarat,VIC,coastline couriers,Standard,82.3,80.34,Delivered
+SHP-00464,08/07/2025,10/07/2025,10/07/2025,Melbourne DC,Wollongong,NSW,Outback Linehaul,Standard,79.8,$76.81,Delivered
+SHP-00744,03/10/2025,05/10/2025,04/10/2025,Brisbane DC,Ballarat,VIC,Coastline Couriers,Standard,15.5,42.01,Delivered
+SHP-00883,19/08/2025,23/08/2025,24/08/2025,Brisbane DC,Hobart,Tasmania,Redback Transport,Standard,10.2,39.12,Delivered
+SHP-00317,30/09/2025,06/10/2025,06/10/2025,Melbourne DC,Darwin,NT,Wattle Express,Standard,63.4,118.9,Delivered
+SHP-00325,12/08/2025,15/08/2025,14/08/2025,Melbourne DC,Adelaide,SA,coastline couriers,Standard,14.0,$34.71,Delivered
+SHP-00309,18/11/2025,22/11/2025,22/11/2025,Brisbane DC,Dubbo,NSW,Redback Transport ,Standard,150.7,190.29,Delivered
+SHP-00120,02/11/2025,06/11/2025,06/11/2025,Melbourne DC,Townsville,QLD,Wattle Express,Standard,22.7,56.46,Delivered
+SHP-00780,06/07/2025,09/07/2025,09/07/2025,Melbourne DC,Perth,WA,wattle express,Express,114.5,219.1,Delivered
+SHP-00162,02/09/2025,04/09/2025,04/09/2025,Brisbane DC,Gold Coast,QLD,Coastline Couriers,Standard,275.6,195.71,Delivered
+SHP-00762,06/08/2025,07/08/2025,09/08/2025,Sydney DC,Gold Coast,QLD,Coastline Couriers,Express,31.3,58.03,Delivered
+SHP-00851,23/08/2025,24/08/2025,24/08/2025,Sydney DC,Canberra,ACT,Outback Linehaul,Express,51.5,75.74,Delivered
+SHP-00272,20/07/2025,22/07/2025,22/07/2025,Sydney DC,Dubbo,NSW,Outback Linehaul ,Standard,300.4,211.18,Delivered
+SHP-00054,04/12/2025,10/12/2025,16/12/2025,Melbourne DC,Darwin,NT,Wattle Express,Standard,129.3,197.74,Delivered
+SHP-00594,04/08/2025,05/08/2025,05/08/2025,Brisbane DC,Geelong,VIC,Coastline Couriers,Express,48.7,66.2,Delivered
+SHP-00126,12/09/2025,14/09/2025,14/09/2025,Brisbane DC,Cairns,QLD,Coastline Couriers,Standard,141.6,114.19,Delivered
+SHP-00694,23/08/2025,24/08/2025,23/08/2025,Brisbane DC,Melbourne,VIC,Outback Linehaul,Standard,0,76.05,Delivered
+SHP-00986,15/07/2025,16/07/2025,16/07/2025,Sydney DC,Wollongong,NSW,Redback Transport,Express,17.1,50.14,Delivered
+SHP-00678,07/08/2025,08/08/2025,08/08/2025,Melbourne DC,Sydney,NSW,redback transport,Standard,57.4,43.1,Delivered
+SHP-00993,2025-11-26,2025-12-02,2025-12-01,Brisbane DC,Darwin,NT,Wattle Express,,338.9,480.07,Delivered
+SHP-00377,27/08/2025,29/08/2025,02/09/2025,Brisbane DC,Adelaide,SA,Redback Transport,Express,78.0,125.56,Delivered
+SHP-00572,05/12/2025,06/12/2025,06/12/2025,Melbourne DC,Gold Coast,QLD,Redback Transport,,50.1,65.77,Delivered
+SHP-00140,10/11/2025,12/11/2025,12/11/2025,Sydney DC,Dubbo,NSW,Wattle Express ,Standard,279.9,191.16,Delivered
+SHP-00759,10/11/2025,11/11/2025,10/11/2025,Brisbane DC,Sydney,NSW,Wattle Express,Standard,22.4,32.53,Delivered
+SHP-00915,11/07/2025,13/07/2025,13/07/2025,Brisbane DC,Canberra,ACT,Outback Linehaul,Standard,100.3,84.73,Delivered
+SHP-00843,17/11/2025,20/11/2025,20/11/2025,Melbourne DC,Dubbo,NSW,Redback Transport,Express,382.3,653.97,Delivered
+SHP-00612,19/10/2025,20/10/2025,20/10/2025,Brisbane DC,Melbourne,VIC,Wattle Express,Standard,52.4,43.85,Delivered
+SHP-00116,02/09/2025,04/09/2025,04/09/2025,Melbourne DC,Wollongong,NSW,Redback Transport,Standard,5.2,28.93,Delivered
+SHP-00187,18/08/2025,24/08/2025,25/08/2025,Sydney DC,Darwin,Northern Territory,Outback Linehaul,Standard,135.7,214.62,Delivered
+SHP-00458,05/09/2025,06/09/2025,06/09/2025,Brisbane DC,Townsville,QLD,Redback Transport,Express,368.6,359.19,Delivered
+SHP-00817,19/11/2025,22/11/2025,24/11/2025,Melbourne DC,Hobart,TAS,Coastline Couriers,Express,0,215.07,Delivered
+SHP-00407,11/07/2025,15/07/2025,15/07/2025,Brisbane DC,Dubbo,NSW,Redback Transport,Standard,53.6,81.33,Delivered
+SHP-00999,07/11/2025,08/11/2025,08/11/2025,Sydney DC,Brisbane,QLD,Coastline Couriers ,Express,214.8,133.2,Delivered
+SHP-00948,16/11/2025,17/11/2025,16/11/2025,Sydney DC,Sydney,NSW,Coastline Couriers,Standard,100.5,62.99,Delivered
+SHP-00331,14/11/2025,17/11/2025,17/11/2025,Brisbane DC,Hobart,TAS,Coastline Couriers ,Express,69.1,136.19,Delivered
+SHP-00147,14/11/2025,16/11/2025,16/11/2025,Brisbane DC,Gold Coast,QLD,Wattle Express,Standard,17.3,43.91,Delivered
+SHP-00409,27/09/2025,30/09/2025,30/09/2025,Sydney DC,Cairns,QLD,Outback Linehaul,Express,20.3,64.36,Delivered
+SHP-00190,20/09/2025,24/09/2025,23/09/2025,Melbourne DC,Dubbo,NSW,Outback Linehaul,Standard,81.3,120.23,Delivered
+SHP-00350,19/08/2025,21/08/2025,21/08/2025,Sydney DC,Dubbo,NSW,Wattle Express,,94.9,85.44,Delivered
+SHP-00090,15/10/2025,19/10/2025,18/10/2025,Melbourne DC,Hobart,TAS,Coastline Couriers,Standard,170.9,218.34,Delivered
+SHP-00907,21/12/2025,23/12/2025,23/12/2025,Brisbane DC,Ballarat,VIC,Wattle Express,Standard,53.7,64.07,Delivered
+SHP-00711,14/07/2025,18/07/2025,22/07/2025,Brisbane DC,Dubbo,nsw,Redback Transport,Standard,51.7,78.24,Delivered
+SHP-00947,12/09/2025,16/09/2025,16/09/2025,Melbourne DC,Dubbo,NSW,Redback Transport,Standard,33.2,69.1,Delivered
+SHP-00965,26/08/2025,28/08/2025,,Brisbane DC,Canberra,ACT,Redback Transport,Standard,80.0,81.61,In Transit
+SHP-00704,06/12/2025,08/12/2025,08/12/2025,Brisbane DC,Geelong,VIC,Redback Transport,Standard,93.6,86.64,Delivered
+SHP-00949,31/07/2025,04/08/2025,04/08/2025,Melbourne DC,Townsville,QLD,Outback Linehaul,Standard,23.7,N/A,Delivered
+SHP-00023,27/11/2025,29/11/2025,29/11/2025,Brisbane DC,Newcastle,NSW,Coastline Couriers,Standard,13.3,31.56,Delivered
+SHP-00923,30/07/2025,05/08/2025,05/08/2025,Sydney DC,Darwin,NT,Coastline Couriers ,Standard,-38.2,83.98,Delivered
+SHP-00293,22/12/2025,24/12/2025,24/12/2025,Sydney DC,Gold Coast,qld,Coastline Couriers,Standard,78.1,70.65,Delivered
+SHP-00684,2025-10-04,2025-10-08,2025-10-07,Sydney DC,Townsville,QLD,Redback Transport,Standard,117.1,154.48,Delivered
+SHP-00885,25/10/2025,27/10/2025,27/10/2025,Brisbane DC,Cairns,QLD,Outback Linehaul,Standard,66.3,66.77,Delivered
+SHP-00634,08/08/2025,12/08/2025,06/08/2025,Brisbane DC,Hobart,TAS,Redback Transport,Standard,25.1,61.38,Delivered
+SHP-00847,20/09/2025,24/09/2025,24/09/2025,Brisbane DC,Perth,WA,Outback Linehaul,,96.7,128.15,Delivered
+SHP-00288,15/09/2025,19/09/2025,,Brisbane DC,Dubbo,NSW,Outback Linehaul,Standard,40.3,68.37,Cancelled
+SHP-00214,26/08/2025,30/08/2025,30/08/2025,Melbourne DC,Hobart,TAS,WATTLE EXP,Standard,58.1,95.5,Delivered
+SHP-00715,27/07/2025,31/07/2025,31/07/2025,Sydney DC,Hobart,TAS,Redback Transport,Standard,43.7,72.94,Delivered
+SHP-00066,07/09/2025,08/09/2025,08/09/2025,Brisbane DC,Sydney,nsw,Outback Linehaul,Standard,58.5,54.22,Delivered
+SHP-00392,11/08/2025,15/08/2025,17/08/2025,Melbourne DC,Perth,WA,Outback Linehaul,Standard,151.9,193.02,Delivered
+SHP-00515,11/11/2025,12/11/2025,07/11/2025,Brisbane DC,Melbourne,VIC,Wattle Express,Standard,79.6,50.56,Delivered
+SHP-00396,08/07/2025,09/07/2025,09/07/2025,Melbourne DC,Melbourne,VIC,Wattle Express,Express,191.6,133.65,Delivered
+SHP-00738,30/10/2025,02/11/2025,02/11/2025,Sydney DC,Adelaide,SA,Redback Transport,Standard,53.2,77.33,Delivered
+SHP-00278,18/10/2025,20/10/2025,19/10/2025,Melbourne DC,Canberra,Australian Capital Territory,WATTLE EXP,Standard,32.5,40.73,Delivered
+SHP-00484,02/08/2025,03/08/2025,04/08/2025,Melbourne DC,Melbourne,VIC,Wattle Express,Express,34.8,50.36,Delivered
+SHP-00772,20/12/2025,21/12/2025,,Brisbane DC,Newcastle,NSW,Coastline Couriers,Express,30.2,N/A,In Transit
+SHP-00380,12/09/2025,13/09/2025,13/09/2025,Melbourne DC,Sydney,NSW,Coastline Couriers,Standard,63.1,55.5,Delivered
+SHP-00951,20/09/2025,23/09/2025,23/09/2025,Melbourne DC,Dubbo,NSW,Outback Linehaul,,25.8,75.65,Delivered
+SHP-00651,30/10/2025,01/11/2025,02/11/2025,Sydney DC,Newcastle,NSW,Outback Linehaul,Standard,178.5,130.19,Delivered
+SHP-00370,22/08/2025,24/08/2025,23/08/2025,Brisbane DC,Gold Coast,QLD,OUTBACK LINEHAUL,Standard,21.6,40.22,Delivered
+SHP-00205,22/07/2025,23/07/2025,23/07/2025,Melbourne DC,Sydney,NSW,Wattle Express,Standard,76.2,52.38,Delivered
+SHP-00812,29/07/2025,31/07/2025,31/07/2025,Sydney DC,Adelaide,SA,Coastline Couriers,Express,46.0,91.45,Delivered
+SHP-00275,09/07/2025,10/07/2025,10/07/2025,Sydney DC,Geelong,VIC,Redback Transport,,32.5,57.46,Delivered
+SHP-00601,04/09/2025,08/09/2025,08/09/2025,Brisbane DC,Perth,wa,Coastline Couriers,Standard,47.6,85.98,Delivered
+SHP-00412,15/11/2025,16/11/2025,22/11/2025,Melbourne DC,Brisbane,QLD,Redback Transport,Standard,108.3,62.15,Delivered
+SHP-00698,09/10/2025,13/10/2025,12/10/2025,Brisbane DC,Perth,WA,Outback Linehaul ,Standard,16.4,44.81,Delivered
+SHP-00339,14/12/2025,15/12/2025,14/12/2025,Brisbane DC,Canberra,ACT,Outback Linehaul,Express,21.7,53.31,Delivered
+SHP-00631,27/07/2025,29/07/2025,30/07/2025,Sydney DC,Dubbo,NSW,Coastline Couriers,Standard,37.2,45.4,Delivered
+SHP-00276,01/11/2025,05/11/2025,05/11/2025,Sydney DC,Cairns,QLD,Coastline Couriers,Standard,89.4,119.14,Delivered
+SHP-00578,29/11/2025,01/12/2025,07/12/2025,Sydney DC,Wollongong,NSW,Coastline Couriers,Standard,56.1,54.81,Delivered
+SHP-00400,21/07/2025,25/07/2025,27/07/2025,Brisbane DC,Perth,WA,Outback Linehaul,Standard,18.3,$52.26,Delivered
+SHP-00479,30/11/2025,04/12/2025,03/12/2025,Melbourne DC,Perth,WA,Wattle Express,Standard,84.6,116.32,Delivered
+SHP-00009,29/07/2025,31/07/2025,30/07/2025,Sydney DC,Canberra,ACT,Wattle Express,Standard,84.9,79.88,Delivered
+SHP-00274,05/10/2025,07/10/2025,06/10/2025,Melbourne DC,Geelong,VIC,Outback Linehaul,Standard,191.8,146.45,Delivered
+SHP-00383,2025-11-25,2025-11-28,2025-11-28,Melbourne DC,Adelaide,SA,Coastline Couriers ,Standard,35.5,52.1,Delivered
+SHP-00029,11/07/2025,15/07/2025,17/07/2025,Sydney DC,Hobart,TAS,Wattle Express,Standard,99.4,137.74,Delivered
+SHP-00742,10/12/2025,13/12/2025,16/12/2025,Brisbane DC,Dubbo,NSW,Coastline Couriers,Express,186.8,337.88,Delivered
+SHP-00512,17/11/2025,21/11/2025,21/11/2025,Melbourne DC,Cairns,QLD,Wattle Express,Standard,181.7,224.9,Delivered
+SHP-00542,07/07/2025,08/07/2025,07/07/2025,Sydney DC,Melbourne,VIC,Coastline Couriers,Standard,48.1,45.96,Delivered
+SHP-00646,2025-10-13,2025-10-16,2025-10-16,Brisbane DC,Adelaide,SA,Outback Linehaul,Standard,36.9,63.23,Delivered
+SHP-00081,12/09/2025,13/09/2025,19/09/2025,Brisbane DC,Sydney,NSW,OUTBACK LINEHAUL,Standard,114.5,64.61,Delivered
+SHP-00824,08/12/2025,09/12/2025,09/12/2025,Sydney DC,Melbourne,VIC,Coastline Couriers,Standard,263.2,123.65,Delivered
+SHP-00247,15/07/2025,19/07/2025,19/07/2025,Sydney DC,Hobart,TAS,Wattle Express,Standard,96.7,N/A,Delivered
+SHP-00036,05/12/2025,08/12/2025,08/12/2025,Melbourne DC,Perth,WA,Coastline Couriers,Express,45.4,106.7,Delivered
+SHP-00750,18/11/2025,22/11/2025,23/11/2025,Melbourne DC,Townsville,QLD,Coastline Couriers,Standard,428.3,497.99,Delivered
+SHP-00267,27/12/2025,30/12/2025,30/12/2025,Brisbane DC,Adelaide,SA,Outback Linehaul,Standard,75.2,98.74,Delivered
+SHP-00252,03/10/2025,07/10/2025,07/10/2025,Melbourne DC,Cairns,QLD,Wattle Express,Standard,108.7,145.09,Delivered
+SHP-00964,18/09/2025,22/09/2025,22/09/2025,Sydney DC,Perth,WA,Wattle Express,Standard,37.9,63.19,Delivered
+SHP-00242,14/07/2025,16/07/2025,16/07/2025,Brisbane DC,Ballarat,VIC,Coastline Couriers,Standard,66.1,N/A,Delivered
+SHP-00545,15/10/2025,16/10/2025,15/10/2025,Melbourne DC,Wollongong,NSW,Wattle Express,Express,121.8,142.15,Delivered
+SHP-00374,11/12/2025,12/12/2025,14/12/2025,Brisbane DC,Newcastle,NSW,Outback Linehaul,Express,7.5,34.41,Delivered
+SHP-00804,2025-07-12,2025-07-14,2025-07-13,Brisbane DC,Gold Coast,QLD,Coastline Couriers ,Standard,18.5,$33.31,Delivered
+SHP-00959,05/12/2025,07/12/2025,08/12/2025,Sydney DC,Ballarat,VIC,Coastline Couriers ,Standard,28.5,42.1,Delivered
+SHP-00904,10/08/2025,11/08/2025,10/08/2025,Melbourne DC,Wollongong,NSW,Wattle Express,Express,240.0,247.4,Delivered
+SHP-00737,11/10/2025,14/10/2025,14/10/2025,Melbourne DC,Dubbo,NSW,Wattle Express,Express,175.3,320.52,Delivered
+SHP-00289,13/10/2025,15/10/2025,15/10/2025,Melbourne DC,Wollongong,NSW,Wattle Express,Standard,0,133.62,Delivered
+SHP-00693,12/10/2025,16/10/2025,,Sydney DC,Townsville,QLD,Wattle Express ,Standard,519.0,591.08,In Transit
+SHP-00662,14/12/2025,16/12/2025,15/12/2025,Melbourne DC,Canberra,ACT,Coastline Couriers,Standard,100.6,92.55,Delivered
+SHP-00347,30/11/2025,01/12/2025,01/12/2025,Sydney DC,Melbourne,VIC,Wattle Express,Standard,20.1,$40.59,Delivered
+SHP-00574,22/07/2025,23/07/2025,25/07/2025,Sydney DC,Brisbane,QLD,Wattle Express,Standard,32.6,39.49,Delivered
+SHP-00206,17/07/2025,19/07/2025,19/07/2025,Sydney DC,Gold Coast,QLD,Redback Transport,Standard,65.0,62.78,Delivered
+SHP-00226,25/08/2025,27/08/2025,,Brisbane DC,Newcastle,NSW,Coastline Couriers,Standard,115.9,104.53,Cancelled
+SHP-00763,20/10/2025,22/10/2025,22/10/2025,Brisbane DC,Geelong,VIC,Redback Transport,Standard,17.6,31.55,Delivered
+SHP-00390,15/11/2025,17/11/2025,17/11/2025,Brisbane DC,Ballarat,VIC,Coastline Couriers ,Standard,38.4,$54.66,Delivered
+SHP-00729,22/12/2025,23/12/2025,23/12/2025,Brisbane DC,Melbourne,VIC,Wattle Express,Standard,974.9,367.18,Delivered
+SHP-00616,08/11/2025,10/11/2025,12/11/2025,Sydney DC,Wollongong,NSW,Outback Linehaul,Standard,38.9,54.87,Delivered
+SHP-00730,17/10/2025,19/10/2025,19/10/2025,Brisbane DC,Wollongong,NSW,Redback Transport,Standard,66.8,73.38,Delivered
+SHP-00899,07/10/2025,09/10/2025,13/10/2025,Brisbane DC,Canberra,ACT,Redback Transport,Standard,117.7,94.87,Delivered
+SHP-00246,14/12/2025,18/12/2025,22/12/2025,Sydney DC,Cairns,Queensland,redback transport,Standard,673.5,761.72,Delivered
+SHP-00655,28/11/2025,29/11/2025,28/11/2025,Sydney DC,Newcastle,NSW,Wattle Express,Express,172.3,179.85,Delivered
+SHP-00152,05/12/2025,07/12/2025,07/12/2025,Sydney DC,Newcastle,NSW,Wattle Express,Standard,101.6,83.35,Delivered
+SHP-00418,14/11/2025,18/11/2025,,Sydney DC,Perth,WA,Redback Transport,,58.2,88.75,Cancelled
+SHP-00638,14/12/2025,19/12/2025,21/12/2025,Brisbane DC,Darwin,NT,Coastline Couriers,Express,16.6,59.46,Delivered
+SHP-00101,2025-09-23,2025-09-25,2025-09-24,Sydney DC,Newcastle,NSW,Coastline Couriers,Standard,38.8,46.47,Delivered
+SHP-00633,02/07/2025,07/07/2025,07/07/2025,Sydney DC,Darwin,NT,Outback Linehaul,Express,44.8,N/A,Delivered
+SHP-00609,29/12/2025,02/01/2026,02/01/2026,Sydney DC,Cairns,QLD,Wattle Express,,187.0,236.67,Delivered
+SHP-00505,13/12/2025,17/12/2025,17/12/2025,Melbourne DC,Townsville,QLD,Redback Transport,Standard,0,53.61,Delivered
+SHP-00547,23/11/2025,27/11/2025,28/11/2025,Melbourne DC,Hobart,TAS,wattle express,Standard,137.3,178.39,Delivered
+SHP-00041,30/10/2025,05/11/2025,05/11/2025,Brisbane DC,Darwin,NT,Outback Linehaul,Standard,157.2,241.62,Delivered
+SHP-00652,21/09/2025,27/09/2025,28/09/2025,Brisbane DC,Darwin,NT,Wattle Express,Standard,49.3,86.92,Delivered
+SHP-00526,04/07/2025,10/07/2025,12/07/2025,Sydney DC,Darwin,NT,Redback Transport,Standard,29.8,69.94,Delivered
+SHP-00528,08/12/2025,11/12/2025,11/12/2025,Brisbane DC,Perth,WA,Wattle Express,Express,37.5,89.84,Delivered
+SHP-00104,2025-10-05,2025-10-06,2025-10-06,Sydney DC,Sydney,NSW,Wattle Express,Standard,43.4,49.31,Delivered
+SHP-00844,01/08/2025,04/08/2025,03/08/2025,Melbourne DC,Perth,WA,WATTLE EXP,Express,31.5,82.53,Delivered
+SHP-00273,25/12/2025,31/12/2025,01/01/2026,Melbourne DC,Darwin,NT,Wattle Express,Standard,95.3,155.23,Delivered
+SHP-00329,19/09/2025,23/09/2025,23/09/2025,Melbourne DC,Townsville,QLD,Outback Linehaul,Standard,19.5,45.81,Delivered
+SHP-00569,05/07/2025,07/07/2025,,Brisbane DC,Cairns,QLD,Outback Linehaul,Standard,18.7,$44.94,In Transit
+SHP-00865,04/12/2025,06/12/2025,05/12/2025,Melbourne DC,Wollongong,New South Wales,Coastline Couriers,Standard,64.8,72.54,Delivered
+SHP-00352,02/11/2025,07/11/2025,08/11/2025,Melbourne DC,Darwin,NT,Redback Transport,Express,20.0,$64.45,Delivered
+SHP-00141,21/08/2025,22/08/2025,21/08/2025,Brisbane DC,Townsville,QLD,Coastline Couriers,Express,11.4,$45.22,Delivered
+SHP-00682,01/10/2025,05/10/2025,07/10/2025,Sydney DC,Townsville,QLD,Redback Transport,Standard,43.5,71.78,Delivered
+SHP-00421,19/09/2025,20/09/2025,20/09/2025,Melbourne DC,Sydney,NSW,Redback Transport,Standard,250.6,116.27,Delivered
+SHP-00913,06/09/2025,09/09/2025,13/09/2025,Brisbane DC,Dubbo,NSW,Coastline Couriers,Express,38.3,94.67,Delivered
+SHP-00688,11/12/2025,13/12/2025,13/12/2025,Melbourne DC,Canberra,ACT,redback transport,Standard,60.5,59.58,Delivered
+SHP-00151,03/10/2025,06/10/2025,08/10/2025,Brisbane DC,Adelaide,SA,Outback Linehaul,Standard,62.1,76.5,Delivered
+SHP-00303,24/10/2025,26/10/2025,26/10/2025,Melbourne DC,Geelong,VIC,Redback Transport,Standard,76.7,77.8,Delivered
+SHP-00870,22/08/2025,23/08/2025,29/08/2025,Brisbane DC,Brisbane,QLD,Coastline Couriers ,Standard,38.9,36.74,Delivered
+SHP-00121,25/12/2025,29/12/2025,29/12/2025,Sydney DC,Perth,WA,Wattle Express,Standard,95.3,130.29,Delivered
+SHP-00956,17/12/2025,20/12/2025,20/12/2025,Melbourne DC,Dubbo,NSW,Wattle Express,Express,151.2,281.55,Delivered
+SHP-00138,03/12/2025,05/12/2025,05/12/2025,Brisbane DC,Geelong,VIC,Outback Linehaul,Standard,47.7,57.13,Delivered
+SHP-00395,15/12/2025,17/12/2025,,Sydney DC,Dubbo,NSW,Wattle Express,Standard,53.5,63.16,In Transit
+SHP-00892,27/10/2025,30/10/2025,29/10/2025,Melbourne DC,Hobart,TAS,Redback Transport,Express,81.3,163.46,Delivered
+SHP-00133,10/10/2025,12/10/2025,,Sydney DC,Newcastle,NSW,Redback Transport,Standard,72.9,75.04,Cancelled
+SHP-00195,28/07/2025,31/07/2025,31/07/2025,Brisbane DC,Hobart,TAS,Outback Linehaul,Express,24.4,72.49,Delivered
+SHP-00465,23/07/2025,27/07/2025,02/08/2025,Melbourne DC,Cairns,QLD,Coastline Couriers,Standard,138.3,180.01,Delivered
+SHP-00934,22/09/2025,26/09/2025,25/09/2025,Sydney DC,Hobart,TAS,Outback Linehaul ,Standard,177.9,229.83,Delivered
+SHP-00386,23/08/2025,25/08/2025,25/08/2025,Brisbane DC,Cairns,qld,Redback Transport,Standard,142.5,108.2,Delivered
+SHP-00710,30/12/2025,31/12/2025,31/12/2025,Melbourne DC,Melbourne,VIC,Redback Transport,Standard,60.7,50.77,Delivered
+SHP-00979,05/12/2025,06/12/2025,07/12/2025,Sydney DC,Brisbane,QLD,Outback Linehaul,Standard,4.8,22.46,Delivered
+SHP-00310,03/12/2025,07/12/2025,07/12/2025,Brisbane DC,Dubbo,NSW,Coastline Couriers,Standard,69.9,101.13,Delivered
+SHP-00009,29/07/2025,31/07/2025,30/07/2025,Sydney DC,Canberra,ACT,Wattle Express,Standard,84.9,79.88,Delivered
+SHP-00803,22/11/2025,24/11/2025,24/11/2025,Brisbane DC,Wollongong,NSW,Wattle Express,Standard,49.0,50.24,Delivered
+SHP-00427,03/08/2025,06/08/2025,08/08/2025,Sydney DC,Perth,WA,Redback Transport,Express,63.2,$127.22,Delivered
+SHP-00752,13/08/2025,17/08/2025,23/08/2025,Sydney DC,Perth,WA,Outback Linehaul,Standard,92.7,122.48,Delivered
+SHP-00231,07/09/2025,11/09/2025,12/09/2025,Brisbane DC,Perth,WA,Redback Transport,Standard,372.8,431.48,Delivered
+SHP-00985,03/11/2025,05/11/2025,05/11/2025,Sydney DC,Canberra,ACT,OUTBACK LINEHAUL,Standard,136.8,113.12,Delivered
+SHP-00620,20/12/2025,22/12/2025,15/12/2025,Brisbane DC,Adelaide,SA,Coastline Couriers,Express,33.2,74.57,Delivered
+SHP-00314,18/10/2025,22/10/2025,23/10/2025,Sydney DC,Townsville,QLD,Redback Transport,Standard,93.6,N/A,Delivered
+SHP-00702,06/08/2025,12/08/2025,12/08/2025,Brisbane DC,Darwin,NT,Wattle Express,Standard,104.1,173.72,Delivered
+SHP-00807,18/12/2025,20/12/2025,20/12/2025,Brisbane DC,Geelong,Victoria,Coastline Couriers,Standard,51.4,64.58,Delivered
+SHP-00401,13/09/2025,15/09/2025,14/09/2025,Melbourne DC,Ballarat,VIC,Outback Linehaul,Standard,26.2,38.54,Delivered
+SHP-00984,31/10/2025,02/11/2025,02/11/2025,Sydney DC,Gold Coast,Queensland,Wattle Express,Standard,46.1,56.24,Delivered
+SHP-00452,26/10/2025,27/10/2025,27/10/2025,Sydney DC,Sydney,NSW,Coastline Couriers,Standard,92.7,55.7,Delivered
+SHP-00038,30/08/2025,31/08/2025,31/08/2025,Brisbane DC,Cairns,QLD,Wattle Express,Express,142.8,161.81,Delivered
+SHP-00672,30/08/2025,01/09/2025,,Melbourne DC,Newcastle,NSW,Outback Linehaul,Standard,204.2,$153.98,In Transit
+SHP-00308,14/11/2025,18/11/2025,18/11/2025,Sydney DC,Perth,WA,Outback Linehaul,Standard,137.3,171.33,Delivered
+SHP-00261,13/12/2025,14/12/2025,17/12/2025,Sydney DC,Sydney,NSW,Outback Linehaul,Standard,45.9,43.51,Delivered
+SHP-00294,28/09/2025,30/09/2025,02/10/2025,Melbourne DC,Gold Coast,qld,Redback Transport,,316.5,215.86,Delivered
+SHP-00906,09/12/2025,11/12/2025,11/12/2025,Brisbane DC,Wollongong,NSW,Redback Transport,Standard,22.2,35.32,Delivered
+SHP-00311,06/09/2025,08/09/2025,08/09/2025,Sydney DC,Canberra,ACT,Wattle Express,Standard,104.1,83.05,Delivered
+SHP-00062,2025-08-24,2025-08-28,2025-08-30,Brisbane DC,Dubbo,NSW,Outback Linehaul,,81.8,113.45,Delivered
+SHP-00926,15/07/2025,18/07/2025,18/07/2025,Melbourne DC,Hobart,TAS,Outback Linehaul,Express,58.4,124.88,Delivered
+SHP-00371,05/08/2025,08/08/2025,08/08/2025,Melbourne DC,Adelaide,SA,Coastline Couriers,Standard,50.7,65.52,Delivered
+SHP-00836,11/08/2025,13/08/2025,,Melbourne DC,Canberra,ACT,Redback Transport,Standard,21.8,41.63,In Transit
+SHP-00525,29/10/2025,30/10/2025,29/10/2025,Brisbane DC,Sydney,NSW,redback transport,Standard,73.1,57.56,Delivered
+SHP-00585,10/10/2025,12/10/2025,,Melbourne DC,Adelaide,SA,Coastline Couriers,Express,99.8,148.92,In Transit
+SHP-00087,06/09/2025,09/09/2025,09/09/2025,Brisbane DC,Adelaide,SA,Wattle Express,Standard,139.1,152.34,Delivered
+SHP-00157,30/10/2025,01/11/2025,02/11/2025,Sydney DC,Newcastle,NSW,Wattle Express,Standard,33.6,42.6,Delivered
+SHP-00404,17/11/2025,19/11/2025,19/11/2025,Sydney DC,Newcastle,NSW,Wattle Express,Standard,12.3,34.02,Delivered
+SHP-00850,05/10/2025,08/10/2025,08/10/2025,Sydney DC,Townsville,QLD,Wattle Express,Express,31.5,74.68,Delivered
+SHP-00240,26/07/2025,01/08/2025,05/08/2025,Brisbane DC,Darwin,NT,Outback Linehaul,Standard,44.6,92.08,Delivered
+SHP-00393,24/10/2025,27/10/2025,28/10/2025,Melbourne DC,Adelaide,SA,Coastline Couriers,Standard,31.3,50.38,Delivered
+SHP-00771,21/12/2025,22/12/2025,21/12/2025,Brisbane DC,Melbourne,VIC,Redback Transport,Standard,52.0,43.38,Delivered
+SHP-00472,30/11/2025,02/12/2025,01/12/2025,Sydney DC,Wollongong,NSW,Redback Transport,Standard,86.6,84.22,Delivered
+SHP-00403,25/08/2025,26/08/2025,25/08/2025,Sydney DC,Brisbane,QLD,Wattle Express,Standard,130.6,78.36,Delivered
+SHP-00813,05/08/2025,06/08/2025,06/08/2025,Melbourne DC,Brisbane,QLD,wattle express,Standard,54.9,53.69,Delivered
+SHP-00378,30/07/2025,01/08/2025,01/08/2025,Sydney DC,Wollongong,NSW,Redback Transport,Standard,101.9,92.5,Delivered
+SHP-00571,20/12/2025,24/12/2025,23/12/2025,Melbourne DC,Perth,WA,Redback Transport,Standard,51.7,84.47,Delivered
+SHP-00416,11/07/2025,13/07/2025,13/07/2025,Melbourne DC,Newcastle,NSW,Outback Linehaul,Standard,70.8,70.37,Delivered
+SHP-00376,04/07/2025,08/07/2025,09/07/2025,Brisbane DC,Perth,WA,Redback Transport ,Standard,88.2,125.41,Delivered
+SHP-00058,09/09/2025,11/09/2025,11/09/2025,Brisbane DC,Geelong,VIC,Wattle Express,Standard,40.8,49.01,Delivered
+SHP-00514,23/07/2025,25/07/2025,25/07/2025,Melbourne DC,Wollongong,NSW,Wattle Express,Standard,34.1,52.05,Delivered
+SHP-00015,31/07/2025,03/08/2025,04/08/2025,Melbourne DC,Adelaide,SA,Redback Transport,Standard,79.6,90.96,Delivered
+SHP-00867,05/09/2025,06/09/2025,07/09/2025,Melbourne DC,Sydney,New South Wales,Outback Linehaul,Express,33.8,49.93,Delivered
+SHP-00430,22/07/2025,24/07/2025,25/07/2025,Sydney DC,Ballarat,VIC,Coastline Couriers,Standard,22.4,33.78,Delivered
+SHP-00122,23/10/2025,24/10/2025,23/10/2025,Brisbane DC,Brisbane,QLD,Outback Linehaul,Standard,144.6,$80.78,Delivered
+SHP-00208,14/12/2025,19/12/2025,,Melbourne DC,Darwin,NT,Redback Transport,Express,29.2,93.34,Cancelled
+SHP-00944,28/11/2025,29/11/2025,29/11/2025,Melbourne DC,Melbourne,VIC,Coastline Couriers,Standard,103.6,63.06,Delivered
+SHP-00582,12/10/2025,14/10/2025,15/10/2025,Melbourne DC,Geelong,VIC,Wattle Express,Standard,6.9,$31.10,Delivered
+SHP-00155,07/10/2025,09/10/2025,09/10/2025,Brisbane DC,Ballarat,VIC,Redback Transport,Standard,252.9,180.91,Delivered
+SHP-00898,16/12/2025,17/12/2025,17/12/2025,Brisbane DC,Sydney,NSW,Wattle Express ,Express,63.3,63.25,Delivered
+SHP-00402,17/08/2025,18/08/2025,,Sydney DC,Melbourne,VIC,Wattle Express,Standard,45.4,42.47,Cancelled
+SHP-00397,16/11/2025,21/11/2025,20/11/2025,Melbourne DC,Darwin,nt,Wattle Express,Express,73.7,$173.89,Delivered
+SHP-00635,03/07/2025,06/07/2025,06/07/2025,Melbourne DC,Adelaide,SA,Outback Linehaul,Standard,26.2,57.0,Delivered
+SHP-00864,11/07/2025,12/07/2025,18/07/2025,Melbourne DC,Newcastle,NSW,Outback Linehaul,Express,107.3,127.88,Delivered
+SHP-00901,06/11/2025,07/11/2025,06/11/2025,Melbourne DC,Sydney,NSW,Outback Linehaul,Standard,68.3,46.18,Delivered
+SHP-00555,30/07/2025,31/07/2025,30/07/2025,Sydney DC,Dubbo,NSW,Redback Transport,Express,31.2,50.17,Delivered
+SHP-00760,12/07/2025,14/07/2025,16/07/2025,Melbourne DC,Ballarat,VIC,Coastline Couriers,Standard,134.4,102.65,Delivered
+SHP-00254,17/09/2025,21/09/2025,21/09/2025,Sydney DC,Cairns,QLD,Wattle Express,Standard,2.7,37.56,Delivered
+SHP-00270,10/08/2025,14/08/2025,13/08/2025,Melbourne DC,Dubbo,NSW,REDBACK,Standard,88.1,131.44,Delivered
+SHP-00030,11/08/2025,12/08/2025,,Melbourne DC,Melbourne,VIC,Outback Linehaul,Standard,128.3,76.72,Cancelled
+SHP-00123,06/10/2025,12/10/2025,13/10/2025,Brisbane DC,Darwin,NT,Redback Transport,Standard,31.7,72.41,Delivered
+SHP-00224,03/11/2025,04/11/2025,04/11/2025,Brisbane DC,Canberra,ACT,Redback Transport,Express,42.8,$66.58,Delivered
+SHP-00544,07/08/2025,09/08/2025,08/08/2025,Brisbane DC,Newcastle,NSW,Outback Linehaul,Standard,50.7,55.69,Delivered
+SHP-00861,19/12/2025,20/12/2025,19/12/2025,Brisbane DC,Gold Coast,QLD,Coastline Couriers,Express,109.7,130.93,Delivered
+SHP-00597,13/08/2025,19/08/2025,19/08/2025,Sydney DC,Darwin,NT,Wattle Express,Standard,20.6,48.02,Delivered
+SHP-00163,09/09/2025,13/09/2025,12/09/2025,Melbourne DC,Cairns,QLD,Redback Transport,Standard,182.9,226.37,Delivered
+SHP-00042,08/09/2025,14/09/2025,14/09/2025,Melbourne DC,Darwin,NT,Wattle Express,Standard,32.3,74.01,Delivered
+SHP-00977,04/09/2025,05/09/2025,05/09/2025,Brisbane DC,Townsville,QLD,Redback Transport,Express,109.4,$122.40,Delivered
+SHP-00388,21/11/2025,23/11/2025,24/11/2025,Brisbane DC,Cairns,QLD,Coastline Couriers,Standard,91.2,86.93,Delivered
+SHP-00306,13/09/2025,15/09/2025,15/09/2025,Sydney DC,Wollongong,NSW,Outback Linehaul,Standard,48.1,50.87,Delivered
+SHP-00481,2025-12-31,2026-01-01,,Brisbane DC,Townsville,QLD,Outback Linehaul,Express,51.2,66.2,Cancelled
+SHP-00076,29/11/2025,01/12/2025,07/12/2025,Sydney DC,Canberra,ACT,Outback Linehaul ,Standard,25.5,41.26,Delivered
+SHP-00761,07/12/2025,09/12/2025,09/12/2025,Brisbane DC,Ballarat,VIC,Coastline Couriers,Standard,10.0,32.0,Delivered
+SHP-00960,01/10/2025,03/10/2025,02/10/2025,Melbourne DC,Wollongong,NSW,Coastline Couriers,Standard,137.1,114.28,Delivered
+SHP-00700,03/07/2025,05/07/2025,04/07/2025,Melbourne DC,Wollongong,New South Wales,Redback Transport,Standard,24.9,46.09,Delivered
+SHP-00426,2025-10-09,2025-10-11,2025-10-10,Melbourne DC,Wollongong,NSW,Wattle Express,Standard,74.9,70.93,Delivered
+SHP-00092,30/11/2025,02/12/2025,,Melbourne DC,Wollongong,NSW,Coastline Couriers,,23.5,48.93,Cancelled
+SHP-00613,07/09/2025,09/09/2025,08/09/2025,Sydney DC,Canberra,ACT,Redback Transport,Standard,231.3,165.29,Delivered
+SHP-00992,2025-09-19,2025-09-23,2025-09-23,Melbourne DC,Townsville,QLD,Wattle Express,Standard,137.0,175.12,Delivered
+SHP-00668,13/10/2025,15/10/2025,14/10/2025,Brisbane DC,Newcastle,NSW,Outback Linehaul,Standard,65.7,60.07,Delivered
+SHP-00024,19/09/2025,20/09/2025,20/09/2025,Melbourne DC,Melbourne,VIC,Coastline Couriers,Standard,36.5,46.77,Delivered
+SHP-00701,19/10/2025,21/10/2025,21/10/2025,Melbourne DC,Ballarat,VIC,Wattle Express,Standard,926.7,584.83,Delivered
+SHP-00073,26/09/2025,27/09/2025,,Sydney DC,Gold Coast,QLD,Coastline Couriers,Express,71.3,88.41,In Transit
+SHP-00787,22/12/2025,26/12/2025,26/12/2025,Melbourne DC,Townsville,QLD,Wattle Express,Standard,21.5,54.79,Delivered
+SHP-00136,21/07/2025,23/07/2025,22/07/2025,Brisbane DC,Geelong,VIC,Redback Transport,Standard,87.9,83.09,Delivered
+SHP-00230,02/08/2025,03/08/2025,04/08/2025,Melbourne DC,Newcastle,NSW,Outback Linehaul,Express,447.2,433.9,Delivered
+SHP-00551,27/10/2025,29/10/2025,30/10/2025,Melbourne DC,Geelong,vic,Coastline Couriers,Standard,22.6,43.1,Delivered
+SHP-00626,30/12/2025,05/01/2026,05/01/2026,Brisbane DC,Darwin,NT,Wattle Express,Standard,653.3,$914.62,Delivered
+SHP-00895,09/08/2025,10/08/2025,10/08/2025,Melbourne DC,Melbourne,VIC,Wattle Express,Standard,233.7,104.81,Delivered
+SHP-00599,11/09/2025,15/09/2025,16/09/2025,Sydney DC,Hobart,TAS,Outback Linehaul,Standard,56.5,86.5,Delivered
+SHP-00408,08/12/2025,11/12/2025,12/12/2025,Sydney DC,Cairns,QLD,Outback Linehaul,Express,296.1,510.45,Delivered
+SHP-00365,28/07/2025,30/07/2025,29/07/2025,Brisbane DC,Wollongong,NSW,Wattle Express,Standard,239.4,166.3,Delivered
+SHP-00471,25/09/2025,26/09/2025,27/09/2025,Melbourne DC,Brisbane,QLD,Wattle Express,Standard,58.0,41.89,Delivered
+SHP-00468,23/07/2025,25/07/2025,25/07/2025,Melbourne DC,Newcastle,NSW,Coastline Couriers,Standard,73.2,68.61,Delivered
+SHP-00451,16/10/2025,17/10/2025,16/10/2025,Sydney DC,Melbourne,VIC,Wattle Express,Standard,44.8,49.16,Delivered
+SHP-00237,03/08/2025,05/08/2025,04/08/2025,Sydney DC,Dubbo,NSW,Wattle Express,Standard,58.1,55.92,Delivered
+SHP-00610,12/12/2025,13/12/2025,13/12/2025,Brisbane DC,Melbourne,VIC,Wattle Express,Standard,80.1,49.42,Delivered
+SHP-00733,28/12/2025,01/01/2026,01/01/2026,Melbourne DC,Hobart,TAS,Wattle Express,Standard,44.2,71.4,Delivered
+SHP-00994,27/12/2025,31/12/2025,31/12/2025,Brisbane DC,Perth,WA,Wattle Express,Standard,14.8,43.84,Delivered
+SHP-00059,19/11/2025,20/11/2025,19/11/2025,Brisbane DC,Melbourne,VIC,Wattle Express,Express,35.2,43.59,Delivered
+SHP-00699,15/08/2025,17/08/2025,16/08/2025,Melbourne DC,Wollongong,NSW,Wattle Express,Standard,187.6,135.65,Delivered
+SHP-00003,24/07/2025,26/07/2025,26/07/2025,Sydney DC,Ballarat,VIC,Outback Linehaul,Standard,153.0,122.75,Delivered
+SHP-00202,05/10/2025,11/10/2025,10/10/2025,Melbourne DC,Darwin,NT,Redback Transport,Standard,12.5,N/A,Delivered
+SHP-00406,01/10/2025,03/10/2025,03/10/2025,Sydney DC,Gold Coast,QLD,Redback Transport,Standard,60.1,67.98,Delivered
+SHP-00260,26/08/2025,27/08/2025,27/08/2025,Sydney DC,Melbourne,VIC,Wattle Express,Standard,14.1,38.7,Delivered
+SHP-00417,28/07/2025,30/07/2025,29/07/2025,Sydney DC,Geelong,Victoria,Coastline Couriers,Standard,115.1,90.62,Delivered
+SHP-00049,03/10/2025,05/10/2025,05/10/2025,Brisbane DC,Ballarat,VIC,Redback Transport,Standard,111.4,91.51,Delivered
+SHP-00344,31/07/2025,04/08/2025,04/08/2025,Melbourne DC,Hobart,TAS,Redback Transport,Standard,173.1,220.92,Delivered
+SHP-00428,19/10/2025,20/10/2025,20/10/2025,Brisbane DC,Brisbane,QLD,Wattle Express,Standard,24.0,33.88,Delivered
+SHP-00096,2025-07-12,2025-07-17,2025-07-17,Sydney DC,Darwin,NT,Redback Transport,Express,11.0,43.19,Delivered
+SHP-00952,17/08/2025,19/08/2025,19/08/2025,Sydney DC,Ballarat,VIC,Wattle Express,Standard,83.8,78.02,Delivered
+SHP-00831,19/12/2025,20/12/2025,19/12/2025,Melbourne DC,Wollongong,NSW,Wattle Express,Express,31.9,50.34,Delivered
+SHP-00778,30/09/2025,01/10/2025,01/10/2025,Sydney DC,Melbourne,VIC,redback transport,Standard,35.3,45.87,Delivered
+SHP-00796,18/11/2025,22/11/2025,24/11/2025,Melbourne DC,Cairns,QLD,Wattle Express,Standard,50.0,87.24,Delivered
+SHP-00043,16/11/2025,18/11/2025,22/11/2025,Brisbane DC,Ballarat,VIC,Wattle Express,Standard,31.8,53.27,Delivered
+SHP-00199,06/08/2025,10/08/2025,09/08/2025,Sydney DC,Cairns,QLD,Wattle Express,Standard,171.6,217.22,Delivered
+SHP-00736,25/09/2025,27/09/2025,27/09/2025,Brisbane DC,Gold Coast,QLD,Outback Linehaul,Standard,54.6,58.1,Delivered
+SHP-00382,21/07/2025,24/07/2025,24/07/2025,Sydney DC,Adelaide,SA,Wattle Express,Standard,162.4,158.67,Delivered
+SHP-00250,01/09/2025,02/09/2025,02/09/2025,Brisbane DC,Sydney,NSW,Wattle Express,Express,174.1,114.77,Delivered
+SHP-00106,19/10/2025,21/10/2025,20/10/2025,Melbourne DC,Ballarat,VIC,coastline couriers,Standard,70.8,65.79,Delivered
+SHP-00835,14/07/2025,16/07/2025,16/07/2025,Brisbane DC,Ballarat,vic,Coastline Couriers,Standard,184.5,133.68,Delivered
+SHP-00842,24/12/2025,27/12/2025,27/12/2025,Sydney DC,Hobart,TAS,Redback Transport,Express,11.6,48.38,Delivered
+SHP-00368,04/09/2025,08/09/2025,08/09/2025,Sydney DC,Townsville,Queensland,Coastline Couriers,Standard,76.4,104.15,Delivered
+SHP-00510,06/12/2025,07/12/2025,07/12/2025,Brisbane DC,Melbourne,VIC,REDBACK,Standard,13.5,37.26,Delivered
+SHP-00450,08/11/2025,11/11/2025,15/11/2025,Melbourne DC,Adelaide,SA,Wattle Express,Standard,9.2,40.76,Delivered
+SHP-00735,27/11/2025,01/12/2025,01/12/2025,Melbourne DC,Dubbo,NSW,Wattle Express,Standard,7.8,34.21,Delivered
+SHP-00134,15/12/2025,18/12/2025,21/12/2025,Sydney DC,Townsville,QLD,Redback Transport,Express,56.7,120.15,Delivered
+SHP-00862,12/07/2025,14/07/2025,,Sydney DC,Ballarat,VIC,Wattle Express,Standard,58.0,57.37,Cancelled
+SHP-00225,04/11/2025,09/11/2025,10/11/2025,Sydney DC,Darwin,nt,Coastline Couriers,Express,30.4,96.42,Delivered
+SHP-00153,06/07/2025,12/07/2025,18/07/2025,Brisbane DC,Darwin,nt,Redback Transport,Standard,52.5,98.3,Delivered
+SHP-00713,07/12/2025,11/12/2025,10/12/2025,Sydney DC,Cairns,QLD,Redback Transport,Standard,31.7,60.22,Delivered
+SHP-00732,13/08/2025,17/08/2025,18/08/2025,Brisbane DC,Perth,wa,Coastline Couriers,Standard,137.8,177.83,Delivered
+SHP-00284,22/09/2025,24/09/2025,24/09/2025,Sydney DC,Wollongong,NSW,Redback Transport,Standard,215.7,157.26,Delivered
+SHP-00925,07/07/2025,09/07/2025,09/07/2025,Melbourne DC,Newcastle,NSW,Redback Transport,,215.1,160.42,Delivered
+SHP-00213,18/12/2025,20/12/2025,20/12/2025,Brisbane DC,Wollongong,NSW,WATTLE EXP,Standard,87.8,82.38,Delivered
+SHP-00650,29/12/2025,30/12/2025,30/12/2025,Melbourne DC,Gold Coast,QLD,Coastline Couriers,Express,74.3,95.26,Delivered
+SHP-00037,24/08/2025,26/08/2025,26/08/2025,Brisbane DC,Cairns,QLD,Redback Transport,Standard,93.9,86.3,Delivered
+SHP-00914,17/12/2025,19/12/2025,25/12/2025,Sydney DC,Ballarat,VIC,Redback Transport,Standard,98.6,80.37,Delivered
+SHP-00014,18/11/2025,19/11/2025,18/11/2025,Brisbane DC,Melbourne,VIC,Wattle Express,Standard,237.7,113.89,Delivered
+SHP-00753,14/08/2025,18/08/2025,19/08/2025,Sydney DC,Perth,Western Australia,Redback Transport,Standard,91.9,130.89,Delivered
+SHP-00643,16/07/2025,20/07/2025,22/07/2025,Brisbane DC,Hobart,TAS,Outback Linehaul ,Standard,58.5,92.24,Delivered
+SHP-00754,03/11/2025,04/11/2025,04/11/2025,Melbourne DC,Sydney,NSW,Wattle Express,Standard,77.8,58.41,Delivered
+SHP-00405,25/07/2025,27/07/2025,26/07/2025,Brisbane DC,Newcastle,NSW,Wattle Express,Standard,265.2,187.36,Delivered
+SHP-00690,24/10/2025,30/10/2025,05/11/2025,Sydney DC,Darwin,NT,Redback Transport,Standard,42.2,79.66,Delivered
+SHP-00011,2025-09-06,2025-09-12,,Sydney DC,Darwin,NT,Wattle Express,Standard,151.6,226.26,Cancelled
+SHP-00983,03/07/2025,06/07/2025,08/07/2025,Sydney DC,Perth,WA,Redback Transport,Express,24.7,64.56,Delivered
+SHP-00201,05/12/2025,06/12/2025,,Melbourne DC,Brisbane,QLD,Outback Linehaul,Standard,33.0,31.99,In Transit
+SHP-00728,15/07/2025,17/07/2025,17/07/2025,Brisbane DC,Canberra,ACT,Coastline Couriers,,247.2,178.47,Delivered
+SHP-00617,16/08/2025,18/08/2025,22/08/2025,Sydney DC,Dubbo,NSW,Coastline Couriers,Standard,152.7,120.43,Delivered
+SHP-00592,21/07/2025,25/07/2025,24/07/2025,Brisbane DC,Hobart,TAS,Coastline Couriers ,Standard,42.6,80.64,Delivered
+SHP-00369,01/10/2025,03/10/2025,03/10/2025,Brisbane DC,Ballarat,VIC,Coastline Couriers,Standard,30.1,46.53,Delivered
+SHP-00432,21/08/2025,23/08/2025,23/08/2025,Brisbane DC,Newcastle,NSW,Wattle Express,Standard,24.9,35.94,Delivered
+SHP-00068,18/11/2025,19/11/2025,21/11/2025,Brisbane DC,Canberra,ACT,Wattle Express,Express,49.2,79.1,Delivered
+SHP-00113,12/12/2025,17/12/2025,17/12/2025,Brisbane DC,Darwin,NT,Coastline Couriers,Express,58.7,142.99,Delivered
+SHP-00766,13/08/2025,14/08/2025,14/08/2025,Melbourne DC,Gold Coast,QLD,Coastline Couriers,Express,26.5,58.37,Delivered
+SHP-00969,25/09/2025,27/09/2025,01/10/2025,Sydney DC,Canberra,ACT,Wattle Express ,Standard,146.0,110.74,Delivered
+SHP-00938,01/10/2025,04/10/2025,04/10/2025,Sydney DC,Cairns,QLD,Wattle Express,Express,114.1,222.63,Delivered
+SHP-00135,05/11/2025,09/11/2025,09/11/2025,Melbourne DC,Cairns,QLD,Outback Linehaul,Standard,366.4,424.22,Delivered
+SHP-00749,25/09/2025,27/09/2025,27/09/2025,Brisbane DC,Geelong,Victoria,Outback Linehaul,Standard,128.2,104.84,Delivered
+SHP-00950,2025-11-07,2025-11-08,2025-11-08,Sydney DC,Brisbane,QLD,Coastline Couriers,Standard,106.3,N/A,Delivered
+SHP-00671,08/12/2025,12/12/2025,,Melbourne DC,Hobart,tas,OUTBACK LINEHAUL,Standard,134.1,174.61,In Transit
+SHP-00868,31/07/2025,02/08/2025,01/08/2025,Melbourne DC,Geelong,VIC,Outback Linehaul,Standard,126.1,103.49,Delivered
+SHP-00499,22/11/2025,25/11/2025,26/11/2025,Sydney DC,Perth,WA,Coastline Couriers,Express,99.9,191.84,Delivered
+SHP-00286,15/12/2025,18/12/2025,18/12/2025,Melbourne DC,Adelaide,SA,Outback Linehaul,,28.6,53.58,Delivered
+SHP-00285,28/11/2025,02/12/2025,02/12/2025,Melbourne DC,Dubbo,NSW,Redback Transport,Standard,298.9,350.3,Delivered
+SHP-00091,01/10/2025,07/10/2025,07/10/2025,Sydney DC,Darwin,NT,Redback Transport,Standard,26.1,69.76,Delivered
+SHP-00259,14/08/2025,16/08/2025,15/08/2025,Brisbane DC,Newcastle,NSW,Coastline Couriers,Standard,80.8,69.9,Delivered
+SHP-00061,22/10/2025,23/10/2025,22/10/2025,Brisbane DC,Brisbane,QLD,Coastline Couriers,Standard,30.2,39.71,Delivered
+SHP-00160,06/12/2025,08/12/2025,08/12/2025,Brisbane DC,Canberra,ACT,Wattle Express,Standard,47.5,58.86,Delivered
+SHP-00679,25/12/2025,27/12/2025,27/12/2025,Sydney DC,Wollongong,NSW,Redback Transport,Standard,233.4,165.07,Delivered
+SHP-00139,04/10/2025,05/10/2025,06/10/2025,Brisbane DC,Melbourne,VIC,Coastline Couriers,Express,71.9,67.49,Delivered
+SHP-00235,21/08/2025,26/08/2025,,Melbourne DC,Darwin,NT,Wattle Express,Express,5.8,44.89,Cancelled
+SHP-00859,2025-07-19,2025-07-23,2025-07-23,Melbourne DC,Hobart,TAS,Coastline Couriers,,109.0,144.68,Delivered
+SHP-00641,02/07/2025,04/07/2025,04/07/2025,Sydney DC,Dubbo,NSW,Redback Transport,Standard,48.3,60.75,Delivered
+SHP-00131,2025-08-31,2025-09-01,2025-09-01,Brisbane DC,Sydney,NSW,redback transport,Standard,27.8,34.81,Delivered
+SHP-00550,2025-12-08,2025-12-09,2025-12-09,Melbourne DC,Canberra,ACT,Coastline Couriers,Express,32.0,$49.06,Delivered
+SHP-00302,2025-08-08,2025-08-12,2025-08-16,Brisbane DC,Perth,WA,Redback Transport,Standard,132.0,166.41,Delivered
+SHP-00630,09/11/2025,10/11/2025,11/11/2025,Brisbane DC,Gold Coast,QLD,Outback Linehaul,Express,215.2,220.54,Delivered
+SHP-00219,17/07/2025,19/07/2025,19/07/2025,Sydney DC,Ballarat,VIC,Wattle Express,Standard,51.5,52.61,Delivered
+SHP-00565,10/09/2025,11/09/2025,11/09/2025,Sydney DC,Brisbane,QLD,Outback Linehaul,Standard,487.1,204.63,Delivered
+SHP-00182,29/07/2025,30/07/2025,30/07/2025,Melbourne DC,Melbourne,VIC,Wattle Express,Express,43.4,51.69,Delivered
+SHP-00056,14/09/2025,16/09/2025,16/09/2025,Brisbane DC,Canberra,ACT,Redback Transport,Standard,99.6,88.06,Delivered
+SHP-01000,26/12/2025,27/12/2025,,Brisbane DC,Geelong,VIC,Outback Linehaul,Express,104.3,118.87,In Transit
+SHP-00167,12/09/2025,14/09/2025,14/09/2025,Brisbane DC,Ballarat,VIC,Coastline Couriers,Standard,90.6,85.44,Delivered
+SHP-00489,14/09/2025,17/09/2025,19/09/2025,Melbourne DC,Cairns,QLD,redback transport,Express,148.9,266.61,Delivered
+SHP-00773,04/10/2025,06/10/2025,,Melbourne DC,Newcastle,NSW,Redback Transport,Standard,30.6,50.84,In Transit
+SHP-00740,16/09/2025,17/09/2025,16/09/2025,Brisbane DC,Newcastle,NSW,Wattle Express,Express,26.4,45.5,Delivered
+SHP-00982,20/10/2025,22/10/2025,25/10/2025,Melbourne DC,Gold Coast,Queensland,Coastline Couriers,Standard,44.1,55.71,Delivered
+SHP-00142,18/11/2025,20/11/2025,20/11/2025,Brisbane DC,Cairns,QLD,Coastline Couriers,Standard,186.9,139.77,Delivered
+SHP-00527,28/12/2025,29/12/2025,29/12/2025,Sydney DC,Sydney,nsw,redback transport,Standard,262.9,114.09,Delivered
+SHP-00099,14/10/2025,15/10/2025,14/10/2025,Brisbane DC,Ballarat,VIC,Redback Transport,Express,111.7,125.22,Delivered
+SHP-00674,25/07/2025,27/07/2025,27/07/2025,Sydney DC,Newcastle,NSW,Wattle Express,Standard,58.3,61.4,Delivered
+SHP-00055,09/09/2025,13/09/2025,13/09/2025,Melbourne DC,Cairns,QLD,Wattle Express,Standard,62.0,98.56,Delivered
+SHP-00888,06/08/2025,07/08/2025,,Brisbane DC,Melbourne,VIC,Outback Linehaul,Standard,21.6,28.77,Cancelled
+SHP-00319,27/09/2025,01/10/2025,01/10/2025,Sydney DC,Hobart,TAS,Coastline Couriers,Standard,218.2,274.84,Delivered
+SHP-00340,30/07/2025,01/08/2025,01/08/2025,Sydney DC,Newcastle,NSW,Coastline Couriers,Standard,14.6,40.32,Delivered
+SHP-00283,17/10/2025,19/10/2025,19/10/2025,Sydney DC,Ballarat,Victoria,Outback Linehaul,,133.6,113.82,Delivered
+SHP-00522,16/10/2025,17/10/2025,17/10/2025,Melbourne DC,Melbourne,VIC,Wattle Express,,142.6,$79.48,Delivered
+SHP-00823,06/11/2025,07/11/2025,07/11/2025,Sydney DC,Dubbo,NSW,Redback Transport,Express,50.8,66.28,Delivered
+SHP-00177,15/07/2025,17/07/2025,16/07/2025,Brisbane DC,Canberra,ACT,Wattle Express,Standard,83.4,80.13,Delivered
+SHP-00492,09/07/2025,10/07/2025,11/07/2025,Brisbane DC,Brisbane,QLD,Redback Transport,Express,152.5,$112.63,Delivered
+SHP-00596,09/10/2025,11/10/2025,11/10/2025,Melbourne DC,Ballarat,VIC,Wattle Express,Standard,84.2,73.95,Delivered
+SHP-00521,19/08/2025,21/08/2025,21/08/2025,Melbourne DC,Geelong,VIC,REDBACK,Standard,51.3,59.31,Delivered
+SHP-00159,24/12/2025,27/12/2025,27/12/2025,Sydney DC,Hobart,TAS,Coastline Couriers,Express,183.0,332.77,Delivered
+SHP-00624,13/12/2025,15/12/2025,14/12/2025,Brisbane DC,Cairns,QLD,Coastline Couriers,Standard,113.9,95.06,Delivered
+SHP-00385,26/11/2025,27/11/2025,27/11/2025,Melbourne DC,Sydney,NSW,Wattle Express,Standard,34.6,36.15,Delivered
+SHP-00561,06/10/2025,10/10/2025,09/10/2025,Brisbane DC,Dubbo,NSW,Wattle Express,Standard,136.1,170.32,Delivered
+SHP-00069,01/10/2025,07/10/2025,13/10/2025,Brisbane DC,Darwin,Northern Territory,Redback Transport,Standard,110.4,177.28,Delivered
+SHP-00222,17/10/2025,21/10/2025,21/10/2025,Melbourne DC,Hobart,TAS,Coastline Couriers,Standard,78.7,108.67,Delivered
+SHP-00879,27/11/2025,28/11/2025,27/11/2025,Brisbane DC,Sydney,NSW,Coastline Couriers,Express,198.5,126.72,Delivered
+SHP-00619,16/12/2025,18/12/2025,,Sydney DC,Canberra,ACT,Redback Transport,Standard,90.6,83.64,In Transit
+SHP-00717,04/07/2025,05/07/2025,05/07/2025,Brisbane DC,Brisbane,QLD,Redback Transport,Standard,21.6,38.92,Delivered
+SHP-00828,22/10/2025,23/10/2025,24/10/2025,Melbourne DC,Gold Coast,QLD,Outback Linehaul,Express,276.7,274.48,Delivered
+SHP-00784,24/07/2025,25/07/2025,25/07/2025,Sydney DC,Melbourne,VIC,Redback Transport,Standard,31.5,31.95,Delivered
+SHP-00548,27/08/2025,31/08/2025,02/09/2025,Melbourne DC,Townsville,QLD,Redback Transport,Standard,28.3,60.68,Delivered
+SHP-00491,04/09/2025,06/09/2025,07/09/2025,Melbourne DC,Gold Coast,QLD,Wattle Express,Standard,98.5,81.73,Delivered
+SHP-00243,01/10/2025,02/10/2025,,Brisbane DC,Wollongong,NSW,Redback Transport,Express,78.8,N/A,In Transit
+SHP-00348,09/11/2025,11/11/2025,13/11/2025,Melbourne DC,Ballarat,VIC,Redback Transport,Standard,37.5,54.49,Delivered
+SHP-00954,16/12/2025,17/12/2025,,Brisbane DC,Brisbane,QLD,Coastline Couriers,Standard,381.5,$160.88,In Transit
+SHP-00769,17/09/2025,18/09/2025,18/09/2025,Brisbane DC,Brisbane,QLD,Redback Transport,Express,83.5,67.44,Delivered
+SHP-00052,03/11/2025,05/11/2025,04/11/2025,Brisbane DC,Cairns,QLD,Wattle Express,Standard,117.6,101.57,Delivered
+SHP-00726,04/10/2025,05/10/2025,04/10/2025,Sydney DC,Sydney,NSW,Wattle Express,Standard,212.5,101.72,Delivered
+SHP-00046,17/12/2025,18/12/2025,18/12/2025,Brisbane DC,Sydney,NSW,Outback Linehaul,Standard,133.2,70.52,Delivered
+SHP-00530,02/10/2025,05/10/2025,08/10/2025,Brisbane DC,Adelaide,SA,Outback Linehaul ,Standard,21.4,39.2,Delivered
+SHP-00570,2025-10-26,2025-11-01,2025-11-03,Melbourne DC,Darwin,NT,Redback Transport,Standard,135.7,209.66,Delivered
+SHP-00391,09/12/2025,11/12/2025,,Melbourne DC,Wollongong,NSW,Redback Transport,Standard,324.4,228.57,In Transit
+SHP-00957,07/09/2025,11/09/2025,10/09/2025,Melbourne DC,Hobart,TAS,Coastline Couriers,Standard,38.9,68.66,Delivered
+SHP-00708,02/11/2025,03/11/2025,05/11/2025,Sydney DC,Melbourne,VIC,Redback Transport,Standard,119.9,69.03,Delivered
+SHP-00721,17/07/2025,21/07/2025,23/07/2025,Melbourne DC,Cairns,QLD,Wattle Express,Standard,21.8,55.91,Delivered
+SHP-00172,07/10/2025,11/10/2025,11/10/2025,Melbourne DC,Cairns,QLD,Outback Linehaul,Standard,22.1,44.48,Delivered
+SHP-00482,16/07/2025,19/07/2025,19/07/2025,Brisbane DC,Perth,WA,Outback Linehaul,Express,51.6,114.52,Delivered
+SHP-00707,20/12/2025,26/12/2025,25/12/2025,Sydney DC,Darwin,NT,Wattle Express,Standard,165.7,243.86,Delivered
+SHP-00247,15/07/2025,19/07/2025,19/07/2025,Sydney DC,Hobart,TAS,Wattle Express,Standard,96.7,N/A,Delivered
+SHP-00768,03/12/2025,06/12/2025,05/12/2025,Brisbane DC,Adelaide,SA,Coastline Couriers,Standard,67.0,83.37,Delivered
+SHP-00583,21/08/2025,24/08/2025,26/08/2025,Brisbane DC,Hobart,TAS,Redback Transport,Express,123.9,232.7,Delivered
+SHP-00321,05/10/2025,07/10/2025,13/10/2025,Melbourne DC,Newcastle,NSW,Redback Transport,Standard,54.5,54.02,Delivered
+SHP-00902,05/08/2025,06/08/2025,06/08/2025,Brisbane DC,Cairns,QLD,Redback Transport,Express,184.0,N/A,Delivered
+SHP-00603,19/10/2025,20/10/2025,20/10/2025,Melbourne DC,Melbourne,VIC,Wattle Express,Standard,291.6,$136.66,Delivered
+SHP-00748,27/08/2025,28/08/2025,29/08/2025,Melbourne DC,Melbourne,Victoria,Outback Linehaul,Standard,503.1,200.57,Delivered
+SHP-00084,13/12/2025,14/12/2025,14/12/2025,Brisbane DC,Melbourne,VIC,Coastline Couriers,Express,105.5,N/A,Delivered
+SHP-00946,15/08/2025,19/08/2025,,Brisbane DC,Hobart,TAS,Wattle Express,Standard,57.5,96.44,In Transit
+SHP-00988,06/11/2025,07/11/2025,07/11/2025,Brisbane DC,Newcastle,NSW,Wattle Express,Express,59.1,76.17,Delivered
+SHP-00341,14/12/2025,20/12/2025,21/12/2025,Brisbane DC,Darwin,NT,Redback Transport,Standard,70.7,$116.43,Delivered
+SHP-00381,18/08/2025,20/08/2025,22/08/2025,Melbourne DC,Geelong,VIC,Outback Linehaul,Standard,137.8,105.72,Delivered
+SHP-00549,24/12/2025,28/12/2025,30/12/2025,Sydney DC,Townsville,QLD,Redback Transport,Standard,46.3,79.91,Delivered
+SHP-00217,01/09/2025,05/09/2025,05/09/2025,Brisbane DC,Dubbo,NSW,Coastline Couriers,Standard,616.9,702.07,Delivered
+SHP-00448,26/12/2025,27/12/2025,27/12/2025,Sydney DC,Geelong,VIC,Coastline Couriers,Express,60.8,$83.57,Delivered
+SHP-00516,28/09/2025,29/09/2025,29/09/2025,Melbourne DC,Wollongong,NSW,Coastline Couriers ,Express,19.0,38.54,Delivered
+SHP-00115,14/12/2025,15/12/2025,15/12/2025,Melbourne DC,Newcastle,NSW,redback transport,Express,241.3,249.33,Delivered
+SHP-00792,10/10/2025,12/10/2025,12/10/2025,Brisbane DC,Newcastle,NSW,Coastline Couriers,Standard,8.4,30.8,Delivered
+SHP-00109,15/10/2025,19/10/2025,19/10/2025,Melbourne DC,Hobart,TAS,Coastline Couriers,Standard,54.7,85.6,Delivered
+SHP-00445,24/11/2025,27/11/2025,27/11/2025,Melbourne DC,Cairns,QLD,Redback Transport,Express,70.7,149.06,Delivered
+SHP-00097,30/12/2025,03/01/2026,04/01/2026,Melbourne DC,Perth,WA,Redback Transport,Standard,48.3,75.02,Delivered
+SHP-00580,28/10/2025,30/10/2025,29/10/2025,Brisbane DC,Geelong,VIC,Coastline Couriers,Standard,28.5,44.04,Delivered
+SHP-00375,01/10/2025,02/10/2025,03/10/2025,Brisbane DC,Brisbane,QLD,Coastline Couriers,Standard,27.6,35.65,Delivered
+SHP-00703,12/09/2025,18/09/2025,18/09/2025,Melbourne DC,Darwin,NT,Coastline Couriers,Standard,194.9,N/A,Delivered
+SHP-00005,26/07/2025,29/07/2025,29/07/2025,Sydney DC,Townsville,QLD,Outback Linehaul,Express,29.7,79.06,Delivered
+SHP-00741,16/12/2025,17/12/2025,18/12/2025,Brisbane DC,Brisbane,QLD,Wattle Express,Standard,-37.3,N/A,Delivered
+SHP-00501,05/09/2025,08/09/2025,,Sydney DC,Perth,WA,Redback Transport,Express,34.8,84.8,In Transit
+SHP-00932,05/09/2025,06/09/2025,,Sydney DC,Brisbane,QLD,Wattle Express,Standard,215.7,96.17,Cancelled
+SHP-00587,17/10/2025,21/10/2025,23/10/2025,Brisbane DC,Perth,WA,Outback Linehaul,Standard,243.3,291.44,Delivered
+SHP-00535,29/08/2025,30/08/2025,30/08/2025,Melbourne DC,Sydney,NSW,Wattle Express,Standard,54.2,N/A,Delivered
+SHP-00128,11/12/2025,15/12/2025,15/12/2025,Sydney DC,Townsville,QLD,Wattle Express,Standard,188.5,235.39,Delivered
+SHP-00805,07/10/2025,08/10/2025,08/10/2025,Brisbane DC,Townsville,QLD,Wattle Express,Express,17.0,38.67,Delivered
+SHP-00538,18/12/2025,20/12/2025,21/12/2025,Sydney DC,Geelong,VIC,Outback Linehaul ,Standard,23.6,36.06,Delivered
+SHP-00933,29/07/2025,01/08/2025,01/08/2025,Sydney DC,Adelaide,SA,Wattle Express,Standard,125.9,137.23,Delivered
+SHP-00929,03/07/2025,05/07/2025,04/07/2025,Melbourne DC,Geelong,VIC,REDBACK,Standard,107.7,90.75,Delivered
+SHP-00362,12/08/2025,14/08/2025,18/08/2025,Brisbane DC,Newcastle,NSW,Outback Linehaul,Standard,94.8,77.16,Delivered
+SHP-00070,08/07/2025,14/07/2025,,Melbourne DC,Darwin,NT,Outback Linehaul,Standard,83.2,134.7,Cancelled
+SHP-00176,21/08/2025,22/08/2025,25/08/2025,Sydney DC,Newcastle,nsw,Outback Linehaul,Express,177.8,190.22,Delivered
+SHP-00677,30/09/2025,04/10/2025,04/10/2025,Melbourne DC,Hobart,TAS,REDBACK,Standard,30.3,58.47,Delivered
+SHP-00743,20/10/2025,23/10/2025,24/10/2025,Melbourne DC,Perth,WA,Coastline Couriers,Express,46.4,101.66,Delivered
+SHP-00623,09/11/2025,13/11/2025,12/11/2025,Melbourne DC,Townsville,qld,Wattle Express,Standard,42.9,67.48,Delivered
+SHP-00815,08/08/2025,09/08/2025,09/08/2025,Sydney DC,Sydney,nsw,Coastline Couriers,,237.7,149.29,Delivered
+SHP-00663,26/12/2025,28/12/2025,,Brisbane DC,Adelaide,SA,Redback Transport,Express,26.6,56.81,Cancelled
+SHP-00102,20/11/2025,22/11/2025,22/11/2025,Brisbane DC,Canberra,ACT,Wattle Express,Standard,108.9,85.73,Delivered
+SHP-00173,31/07/2025,03/08/2025,05/08/2025,Brisbane DC,Adelaide,SA,Coastline Couriers,,150.4,161.95,Delivered
+SHP-00981,24/08/2025,27/08/2025,,Melbourne DC,Cairns,QLD,Redback Transport ,Express,511.8,872.88,In Transit
+SHP-00718,14/09/2025,16/09/2025,16/09/2025,Brisbane DC,Wollongong,NSW,Wattle Express,Standard,15.3,44.01,Delivered
+SHP-00442,31/10/2025,01/11/2025,31/10/2025,Sydney DC,Sydney,NSW,Redback Transport,Standard,112.5,72.16,Delivered
+SHP-00194,14/11/2025,16/11/2025,18/11/2025,Brisbane DC,Canberra,ACT,Coastline Couriers,Standard,72.0,70.73,Delivered
+SHP-00186,21/11/2025,22/11/2025,22/11/2025,Melbourne DC,Melbourne,VIC,Outback Linehaul,Express,52.9,52.73,Delivered
+SHP-00007,17/07/2025,19/07/2025,19/07/2025,Sydney DC,Newcastle,NSW,Outback Linehaul,Standard,27.5,49.77,Delivered
+SHP-00564,25/12/2025,27/12/2025,28/12/2025,Brisbane DC,Wollongong,NSW,Wattle Express,Standard,36.0,56.46,Delivered
+SHP-00770,12/09/2025,14/09/2025,14/09/2025,Sydney DC,Geelong,VIC,Coastline Couriers,Standard,230.2,165.75,Delivered
+SHP-00731,23/07/2025,24/07/2025,24/07/2025,Brisbane DC,Townsville,QLD,Coastline Couriers,Express,129.5,139.69,Delivered
+SHP-00232,25/10/2025,26/10/2025,,Brisbane DC,Gold Coast,qld,Coastline Couriers,Express,324.9,323.37,In Transit
+SHP-00166,02/07/2025,03/07/2025,,Brisbane DC,Canberra,ACT,Wattle Express,Express,482.0,460.94,In Transit
+SHP-00863,05/07/2025,09/07/2025,09/07/2025,Melbourne DC,Perth,WA,Wattle Express,Standard,162.1,210.93,Delivered
+SHP-00353,07/11/2025,08/11/2025,07/11/2025,Brisbane DC,Wollongong,NSW,Coastline Couriers,Express,113.1,122.34,Delivered
+SHP-00821,09/07/2025,11/07/2025,12/07/2025,Melbourne DC,Ballarat,VIC,Coastline Couriers,Standard,106.6,84.65,Delivered
+SHP-00094,03/08/2025,05/08/2025,05/08/2025,Sydney DC,Gold Coast,QLD,Outback Linehaul,Standard,86.1,71.88,Delivered
+SHP-00118,06/08/2025,07/08/2025,06/08/2025,Brisbane DC,Melbourne,VIC,Redback Transport,Standard,9.3,24.53,Delivered
+SHP-00456,18/10/2025,20/10/2025,26/10/2025,Melbourne DC,Adelaide,SA,OUTBACK LINEHAUL,Express,10.5,37.5,Delivered
+SHP-00930,19/09/2025,21/09/2025,,Brisbane DC,Wollongong,NSW,Wattle Express,Standard,58.9,67.14,In Transit
+SHP-00002,27/12/2025,28/12/2025,28/12/2025,Sydney DC,Sydney,New South Wales,Coastline Couriers,Standard,318.7,136.65,Delivered
+SHP-00130,07/11/2025,09/11/2025,08/11/2025,Melbourne DC,Wollongong,NSW,Outback Linehaul,Standard,21.1,38.26,Delivered
+SHP-00611,11/10/2025,12/10/2025,12/10/2025,Melbourne DC,Geelong,VIC,Wattle Express ,Express,50.0,74.71,Delivered
+SHP-00712,19/08/2025,20/08/2025,21/08/2025,Melbourne DC,Sydney,NSW,Outback Linehaul,Standard,36.0,38.84,Delivered
+SHP-00026,19/11/2025,20/11/2025,20/11/2025,Sydney DC,Melbourne,VIC,WATTLE EXP,Express,101.7,$82.91,Delivered
+SHP-00912,10/11/2025,14/11/2025,,Sydney DC,Townsville,QLD,Wattle Express,Standard,66.7,94.22,In Transit
+SHP-00475,29/07/2025,04/08/2025,05/08/2025,Melbourne DC,Darwin,NT,Redback Transport,Standard,39.8,82.35,Delivered
+SHP-00474,05/12/2025,07/12/2025,07/12/2025,Melbourne DC,Canberra,ACT,Wattle Express,Standard,167.4,132.27,Delivered
+SHP-00262,17/08/2025,21/08/2025,21/08/2025,Melbourne DC,Hobart,TAS,Wattle Express,Standard,38.2,68.2,Delivered
+SHP-00080,06/10/2025,08/10/2025,08/10/2025,Melbourne DC,Geelong,VIC,Wattle Express,Standard,21.3,39.67,Delivered
+SHP-00192,29/09/2025,01/10/2025,30/09/2025,Brisbane DC,Canberra,ACT,Redback Transport,Standard,83.9,71.45,Delivered
+SHP-00534,07/08/2025,09/08/2025,09/08/2025,Sydney DC,Dubbo,NSW,Wattle Express,Standard,71.8,$68.28,Delivered
+SHP-00363,03/12/2025,05/12/2025,,Brisbane DC,Townsville,QLD,Outback Linehaul,Standard,132.1,111.72,Cancelled
+SHP-00379,01/11/2025,06/11/2025,08/11/2025,Melbourne DC,Darwin,NT,Outback Linehaul,Express,95.1,217.31,Delivered
+SHP-00469,21/08/2025,23/08/2025,23/08/2025,Brisbane DC,Townsville,QLD,Coastline Couriers,Standard,240.0,168.09,Delivered
+SHP-00145,19/11/2025,21/11/2025,22/11/2025,Melbourne DC,Adelaide,SA,Wattle Express ,,20.8,47.35,Delivered
